@@ -1,6 +1,6 @@
 # ⭐ Nice to Know
 
-Repositories I starred on GitHub, organized by topic. **171 repositories** in **20 categories**.
+Repositories I starred on GitHub, organized by topic. **173 repositories** in **20 categories**.
 
 Updated automatically every day (last run 2026-12-13) · tag index in [TAGS.md](TAGS.md)
 
@@ -25,7 +25,7 @@ Updated automatically every day (last run 2026-12-13) · tag index in [TAGS.md](
 - [☁️ Cloud Security & AWS](#️-cloud-security--aws) (5)
 - [🔴 Offensive Tools & Recon](#-offensive-tools--recon) (14)
 - [🔑 Wordlists, Passwords & Bug Bounty](#-wordlists-passwords--bug-bounty) (5)
-- [🏢 Active Directory](#-active-directory) (3)
+- [🏢 Active Directory](#-active-directory) (5)
 - [🎓 Labs & Learning](#-labs--learning) (4)
 - [🎨 Design, UI & Frontend](#-design-ui--frontend) (7)
 - [🛠️ Developer Tools & Automation](#️-developer-tools--automation) (9)
@@ -39,7 +39,7 @@ _Autonomous agents and frameworks that use LLMs for pentesting, bug bounty and r
 |---|---|---|---:|---|---|
 | [usestrix/strix](https://github.com/usestrix/strix) | Open-source AI penetration testing tool to find and fix your app’s vulnerabilities. | Python | 80.2k | 🟢 today | `ai` `red-team` |
 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. | TypeScript | 53.1k | 🟢 10d ago | `ai` `red-team` |
-| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. | Go | 39.2k | 🟢 today | `ai` `mcp` `red-team` |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. | Go | 39.3k | 🟢 today | `ai` `mcp` `red-team` |
 | [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST) | autonomous red teaming platform; multi-agent offensive-security meta-harness | TypeScript | 7.2k | 🟡 3mo ago | `ai` `red-team` |
 | [sooryathejas/METATRON](https://github.com/sooryathejas/METATRON) | AI-powered penetration testing assistant using local LLM on linux \(Parrot OS\) | Python | 4.4k | 🔴 8mo ago | `ai` `red-team` |
 | [samugit83/redamon](https://github.com/samugit83/redamon) | Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent. | Python | 3.7k | 🟢 1d ago | `ai` `mcp` `claude-code` `red-team` |
@@ -47,7 +47,7 @@ _Autonomous agents and frameworks that use LLMs for pentesting, bug bounty and r
 | [visa/visa-vulnerability-agentic-harness](https://github.com/visa/visa-vulnerability-agentic-harness) | Visa Vulnerability Agentic Harness | Python | 3.2k | 🟢 21d ago | `ai` |
 | [OWASP/APTS](https://github.com/OWASP/APTS) | OWASP Autonomous Penetration Testing Standard | Python | 726 | 🟢 8d ago | `red-team` |
 | [Stanford-Trinity/ARTEMIS](https://github.com/Stanford-Trinity/ARTEMIS) | — | Rust | 586 | 🔴 8mo ago | `ai` |
-| [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC) | Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture. | Go | 559 | 🟢 today | `ai` `mcp` `claude-code` `red-team` |
+| [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC) | Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture. | Go | 560 | 🟢 today | `ai` `mcp` `claude-code` `red-team` |
 | [0xwi11iam/Suijin](https://github.com/0xwi11iam/Suijin) | Suijin is an open-source fully autonomous red teaming / web app pentesting framework for AI models. Powered by LangGraph, designed for bug bounty hunters and CTF players. | Python | 85 | 🟢 today | `ai` `red-team` |
 | [Pigyon/tanuki](https://github.com/Pigyon/tanuki) | Proxy for AI security testing. keeping real target data out of LLM'S API logs. | Go | 57 | 🟢 18d ago | `ai` |
 | [knowbe4/frieren-dast-ai](https://github.com/knowbe4/frieren-dast-ai) | AI-driven Dynamic Application Security Testing tool for security engineers. Combines an HTTPS MITM proxy with a multi-agent scanner and a real-time web dashboard. Route any browser or tool through the proxy — findings appear automatically. | Python | 52 | 🟢 1d ago | `ai` |
@@ -61,14 +61,14 @@ _LLM scanners, jailbreaks, prompt injection and intentionally vulnerable AI labs
 | Repository | Description | Language | Stars | Activity | Tags |
 |---|---|---|---:|---|---|
 | [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE\! - AI SYSTEMS TRANSPARENCY FOR ALL\! 👐 | — | 54.1k | 🟡 1mo ago | `ai` `claude-code` `red-team` |
-| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | LIST OF ALL MY JAILBREAKS | — | 27.6k | 🟢 1d ago |  |
+| [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | LIST OF ALL MY JAILBREAKS | — | 27.6k | 🟢 2d ago |  |
 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | the LLM vulnerability scanner | Python | 10.4k | 🟢 1d ago | `ai` |
 | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI. | Python | 5.3k | 🟢 today | `ai` `red-team` |
 | [microsoft/AI-Red-Teaming-Playground-Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs) | AI Red Teaming playground labs to run AI Red Teaming trainings including infrastructure. | TypeScript | 2.4k | 🔴 10mo ago | `ai` `red-team` |
 | [harishsg993010/damn-vulnerable-MCP-server](https://github.com/harishsg993010/damn-vulnerable-MCP-server) | Damn Vulnerable MCP Server | Python | 1.4k | 🟡 1mo ago | `mcp` |
 | [Mobius-Dev/mobius-llm-adversity](https://github.com/Mobius-Dev/mobius-llm-adversity) | This repository documents a series of experiments focused on adversarial prompting and jailbreaks against large language models. It is part of my personal red teaming portfolio, intended to showcase prompt engineering techniques, jailbreak persistence, and alignment failure analysis. | — | 122 | 🔴 1y ago | `ai` `red-team` |
 | [OWASP/Basileak](https://github.com/OWASP/Basileak) | Intentionally vulnerable LLM | HTML | 35 | 🟡 3mo ago | `ai` |
-| [OWASP/OWASP-Agentic-AI-Goat](https://github.com/OWASP/OWASP-Agentic-AI-Goat) | — | JavaScript | 19 | 🟡 1mo ago | `ai` |
+| [OWASP/OWASP-Agentic-AI-Goat](https://github.com/OWASP/OWASP-Agentic-AI-Goat) | — | JavaScript | 20 | 🟡 1mo ago | `ai` |
 | [imouiche/mitre-atlas-mcp-server](https://github.com/imouiche/mitre-atlas-mcp-server) | AI threat-modelling tools: architecture in, ATLAS out. | Python | 8 | 🟢 18d ago | `ai` `mcp` |
 | [bguiz/evals-with-deepeval-tute](https://github.com/bguiz/evals-with-deepeval-tute) | Evals with DeepEval tutorial | — | 3 | 🟡 2mo ago |  |
 
@@ -119,10 +119,10 @@ _Model Context Protocol servers that connect AI agents to tools and data._
 | [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) | Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS | Python | 3.8k | 🟢 today | `ai` `mcp` `cloud` |
 | [mukul975/cve-mcp-server](https://github.com/mukul975/cve-mcp-server) | Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&amp;CK, Shodan, VirusTotal, and more. | Python | 1.8k | 🟡 2mo ago | `ai` `mcp` `claude-code` |
 | [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp) | 160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early warning, migration and border flows, cyber, climate, news and more. Dated observation history, 29 research prompts, cited briefs, geofences, SSE dashboard. MIT, no paid API keys. | Python | 1.1k | 🟡 1mo ago | `ai` `mcp` `claude-code` |
-| [gogoymh/auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp) | NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed. | Python | 594 | 🟢 today | `ai` `mcp` `claude-code` |
+| [gogoymh/auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp) | NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed. | Python | 595 | 🟢 today | `ai` `mcp` `claude-code` |
 | [MorDavid/BloodHound-MCP-AI](https://github.com/MorDavid/BloodHound-MCP-AI) | BloodHound-MCP-AI is integration that connects BloodHound with AI through Model Context Protocol, allowing security professionals to analyze Active Directory attack paths using natural language instead of complex Cypher queries. | Python | 386 | 🔴 1y ago | `ai` `mcp` |
 | [c0tton-fluff/caido-mcp-server](https://github.com/c0tton-fluff/caido-mcp-server) | MCP server for Caido proxy integration. Enables AI assistants like Claude Code to browse, analyse, and interact with HTTP traffic. | Go | 169 | 🟢 3d ago | `ai` `mcp` `claude-code` `red-team` |
-| [M507/AI-SOC-Agent](https://github.com/M507/AI-SOC-Agent) | Blackhat 2025 presentation and codebase: AI SOC agent &amp; MCP server for automated security investigation, alert triage, and incident response. Integrates with ELK, IRIS, and other platforms. | Python | 73 | 🟡 1mo ago | `ai` `mcp` `blue-team` |
+| [M507/AI-SOC-Agent](https://github.com/M507/AI-SOC-Agent) | Blackhat 2025 presentation and codebase: AI SOC agent &amp; MCP server for automated security investigation, alert triage, and incident response. Integrates with ELK, IRIS, and other platforms. | Python | 75 | 🟡 1mo ago | `ai` `mcp` `blue-team` |
 | [addcontent/nuclei-mcp](https://github.com/addcontent/nuclei-mcp) | An implementation of a Model Context Protocol \(MCP\) for the Nuclei scanner. This tool enables context-aware vulnerability scanning by intelligently providing models and context to the scanning engine, allowing for more efficient and targeted template execution | Go | 52 | 🔴 1y ago | `ai` `mcp` |
 
 [↑ back to contents](#contents)
@@ -134,10 +134,10 @@ _Skill collections and frameworks that shape how coding agents behave._
 | Repository | Description | Language | Stars | Activity | Tags |
 |---|---|---|---:|---|---|
 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework &amp; software development methodology that works. | Shell | 336.9k | 🟢 1d ago | `ai` |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. | JavaScript | 321.8k | 🟢 2d ago | `ai` `mcp` `claude-code` |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin. | TypeScript | 294k | 🟢 today | `ai` |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. | JavaScript | 321.9k | 🟢 2d ago | `ai` `mcp` `claude-code` |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin. | TypeScript | 294.1k | 🟢 today | `ai` |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Production-grade engineering skills for AI coding agents. | JavaScript | 124.4k | 🟢 9d ago | `ai` `claude-code` |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. | JavaScript | 108.9k | 🟢 today | `ai` `claude-code` |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. | JavaScript | 109k | 🟢 today | `ai` `claude-code` |
 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset \(NPE, thread-safety, XSS, SQL injection\), OpenAI &amp; Anthropic compatible. | Go | 59.3k | 🟢 today | `ai` |
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. | Python | 51.4k | 🟢 today | `ai` `mcp` `claude-code` |
 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot. | JavaScript | 42.1k | 🟢 today | `ai` |
@@ -316,6 +316,8 @@ _Active Directory labs, attack and defense._
 | Repository | Description | Language | Stars | Activity | Tags |
 |---|---|---|---:|---|---|
 | [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD) | game of active directory | PowerShell | 8.7k | 🟡 1mo ago | `red-team` |
+| [lithnet/ad-password-protection](https://github.com/lithnet/ad-password-protection) | Active Directory password filter featuring breached password checking and custom complexity rules | C# | 584 | 🟡 1mo ago |  |
+| [lithnet/access-manager](https://github.com/lithnet/access-manager) | Access Manager provides web-based access to local admin \(LAPS\) passwords, BitLocker recovery keys, and just-in-time administrative access to Windows computers in a modern, secure, and user-friendly way. | C# | 268 | 🟢 25d ago |  |
 | [schorschii/LAPS4LINUX](https://github.com/schorschii/LAPS4LINUX) | Local Administrator Password Solution \(LAPS\) - implementation for Linux, macOS and Windows with additional features | Python | 101 | 🟡 1mo ago |  |
 | [TheCyberDefenseGuy/active-directory-attack-and-defense](https://github.com/TheCyberDefenseGuy/active-directory-attack-and-defense) | A technical reference on Active Directory attack techniques, detection and defense. | — | 2 | 🔴 7mo ago | `blue-team` |
 
@@ -359,7 +361,7 @@ _CLIs, automation, public APIs and self-hosted apps._
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | Python | 504.5k | 🟢 1d ago |  |
 | [tw93/Pake](https://github.com/tw93/Pake) | Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux. | Rust | 64.4k | 🟢 2d ago | `ai` `claude-code` |
 | [AykutSarac/jsoncrack.com](https://github.com/AykutSarac/jsoncrack.com) | ✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs. | TypeScript | 44.7k | 🟢 17d ago |  |
-| [googleworkspace/cli](https://github.com/googleworkspace/cli) | Community CLI for Google Workspace APIs. | Rust | 32.7k | 🟢 1d ago | `ai` |
+| [googleworkspace/cli](https://github.com/googleworkspace/cli) | Community CLI for Google Workspace APIs. | Rust | 32.7k | 🟢 2d ago | `ai` |
 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | Open source DocuSign alternative. Create, fill, and sign digital documents ✍️ | Ruby | 19.3k | 🟢 5d ago |  |
 | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) | CLI for common Playwright actions. Record and generate Playwright code, inspect selectors and take screenshots. | TypeScript | 16k | 🟢 2d ago |  |
 | [GAM-team/GAM](https://github.com/GAM-team/GAM) | command line management for Google Workspace | Python | 4.4k | 🟢 today | `cloud` |

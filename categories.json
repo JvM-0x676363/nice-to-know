@@ -255,7 +255,9 @@
       "repos": [
         "Orange-Cyberdefense/GOAD",
         "TheCyberDefenseGuy/active-directory-attack-and-defense",
-        "schorschii/LAPS4LINUX"
+        "schorschii/LAPS4LINUX",
+        "lithnet/access-manager",
+        "lithnet/ad-password-protection"
       ]
     },
     {
