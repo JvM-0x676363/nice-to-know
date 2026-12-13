@@ -2,10 +2,10 @@
 
 Tags are derived from `tag_rules` in categories.json.
 
-- [`ai`](#ai) (97)
+- [`ai`](#ai) (98)
 - [`blue-team`](#blue-team) (20)
-- [`claude-code`](#claude-code) (35)
-- [`cloud`](#cloud) (15)
+- [`claude-code`](#claude-code) (36)
+- [`cloud`](#cloud) (16)
 - [`mcp`](#mcp) (27)
 - [`pt-br`](#pt-br) (3)
 - [`red-team`](#red-team) (33)
@@ -24,6 +24,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [akitaonrails/ai-jail](https://github.com/akitaonrails/ai-jail): Multi-OS sandbox to run AI agents with better constraints \(it is not 100% secure, but enough\)
 - [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory): Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review): Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset \(NPE, thread-safety, XSS, SQL injection\), OpenAI &amp; Anthropic compatible.
+- [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec): Security review for AI coding agents \(Claude Code, Cursor, Codex, Gemini, Copilot\). The smallest change that ruins an attacker's day.
 - [anomalyco/opencode](https://github.com/anomalyco/opencode): The open source coding agent.
 - [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review): An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.
 - [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI): Open-source autonomous AI pentester \(the open-source XBOW alternative\). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
@@ -140,6 +141,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills): Production-grade engineering skills for AI coding agents.
 - [affaan-m/ECC](https://github.com/affaan-m/ECC): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo): Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness \(Lighthouse Agentic Browsing, WebMCP, llms.txt\), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.
+- [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec): Security review for AI coding agents \(Claude Code, Cursor, Codex, Gemini, Copilot\). The smallest change that ruins an attacker's day.
 - [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review): An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.
 - [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI): Open-source autonomous AI pentester \(the open-source XBOW alternative\). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
 - [blader/napkin](https://github.com/blader/napkin): A Claude Code skill that gives the agent persistent memory of its mistakes via a per-repo markdown scratchpad.
@@ -173,6 +175,7 @@ Tags are derived from `tag_rules` in categories.json.
 
 ## cloud
 
+- [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec): Security review for AI coding agents \(Claude Code, Cursor, Codex, Gemini, Copilot\). The smallest change that ruins an attacker's day.
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy): Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
 - [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws): Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS
 - [brennocm/escalint](https://github.com/brennocm/escalint): Static analyzer for AWS IAM privilege escalation paths: maps who can become admin from a read-only snapshot \(not affiliated with Amazon Web Services\).
