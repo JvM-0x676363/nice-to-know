@@ -44,7 +44,8 @@ def md_escape(text: str) -> str:
 
 def anchor(title: str) -> str:
     slug = title.strip().lower()
-    slug = re.sub(r"[^\w\- ]", "", slug, flags=re.UNICODE)
+    # GitHub keeps the emoji variation selector (U+FE0F) in heading ids
+    slug = re.sub(r"[^\w\- ️]", "", slug, flags=re.UNICODE)
     return slug.replace(" ", "-")
 
 
