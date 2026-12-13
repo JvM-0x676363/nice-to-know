@@ -1,0 +1,374 @@
+{
+  "categories": [
+    {
+      "id": "ai-pentest",
+      "title": "🤖 AI Pentest & Red Team",
+      "description": "Autonomous agents and frameworks that use LLMs for pentesting, bug bounty and red teaming.",
+      "repos": [
+        "knowbe4/frieren-dast-ai",
+        "Stanford-Trinity/ARTEMIS",
+        "visa/visa-vulnerability-agentic-harness",
+        "sresarehumantoo/ARTEX-CC",
+        "0xwi11iam/Suijin",
+        "BaaRai/ARTEX",
+        "Armur-Ai/Pentest-Swarm-AI",
+        "samugit83/redamon",
+        "usestrix/strix",
+        "elder-plinius/T3MP3ST",
+        "KeygraphHQ/shannon",
+        "sooryathejas/METATRON",
+        "OWASP/APTS",
+        "Pigyon/tanuki"
+      ]
+    },
+    {
+      "id": "llm-security",
+      "title": "🧠 LLM Security & AI Red Teaming",
+      "description": "LLM scanners, jailbreaks, prompt injection and intentionally vulnerable AI labs.",
+      "repos": [
+        "NVIDIA/garak",
+        "microsoft/PyRIT",
+        "microsoft/AI-Red-Teaming-Playground-Labs",
+        "OWASP/OWASP-Agentic-AI-Goat",
+        "harishsg993010/damn-vulnerable-MCP-server",
+        "OWASP/Basileak",
+        "togg53192-cmd/jailbreaks",
+        "elder-plinius/CL4R1T4S",
+        "Mobius-Dev/mobius-llm-adversity",
+        "imouiche/mitre-atlas-mcp-server",
+        "bguiz/evals-with-deepeval-tute"
+      ]
+    },
+    {
+      "id": "agent-security",
+      "title": "🛡️ Agent Security & Guardrails",
+      "description": "Sandboxes, guardrails, benchmarks and controls for AI agents in production.",
+      "repos": [
+        "uber/ADR",
+        "shashvik/laya-security-guardrail",
+        "agent-substrate/substrate",
+        "akitaonrails/ai-jail",
+        "JvM-0x676363/AgentShield",
+        "ThreatDefence/agentic-attack-detections",
+        "DShamzaj/wazuh-shadow-ai-detection",
+        "NebuSec/ArtexPot"
+      ]
+    },
+    {
+      "id": "security-skills",
+      "title": "🧰 Security Skills for Coding Agents",
+      "description": "Security skills, commands and GitHub Actions for Claude Code, Codex and similar agents.",
+      "repos": [
+        "anthropics/claude-code-security-review",
+        "UnboundCompute/security-agent-skills",
+        "SnailSploit/Claude-Red",
+        "cloudflare/security-audit-skill",
+        "elementalsouls/Claude-BugHunter",
+        "IgorSasovets/devsecops-with-claude",
+        "openai/codex-security",
+        "uphiago/recon-skills",
+        "0xSteph/pentest-ai-agents"
+      ]
+    },
+    {
+      "id": "mcp",
+      "title": "🔌 MCP Servers",
+      "description": "Model Context Protocol servers that connect AI agents to tools and data.",
+      "repos": [
+        "marc-shade/world-intel-mcp",
+        "M507/AI-SOC-Agent",
+        "mukul975/cve-mcp-server",
+        "c0tton-fluff/caido-mcp-server",
+        "0x4m4/hexstrike-ai",
+        "MorDavid/BloodHound-MCP-AI",
+        "addcontent/nuclei-mcp",
+        "gogoymh/auto-ontology-mcp",
+        "aws/agent-toolkit-for-aws"
+      ]
+    },
+    {
+      "id": "agent-skills",
+      "title": "✨ Skills, Plugins & Harnesses for Coding Agents",
+      "description": "Skill collections and frameworks that shape how coding agents behave.",
+      "repos": [
+        "obra/superpowers",
+        "addyosmani/agent-skills",
+        "google/skills",
+        "openai/skills",
+        "getsentry/skills",
+        "github/awesome-copilot",
+        "sickn33/agentic-awesome-skills",
+        "affaan-m/ECC",
+        "virgiliojr94/book-to-skill",
+        "AgriciDaniel/claude-seo",
+        "blader/napkin",
+        "GoogleChrome/modern-web-guidance",
+        "deepseek-ai/deepseek-harness",
+        "alibaba/open-code-review",
+        "tt-a1i/archify"
+      ]
+    },
+    {
+      "id": "coding-agents",
+      "title": "⚙️ Coding Agents, Context & Memory",
+      "description": "Coding agents, token savings, persistent memory and code indexing.",
+      "repos": [
+        "anomalyco/opencode",
+        "codeaashu/free-claude-code",
+        "rtk-ai/rtk",
+        "headroomlabs-ai/headroom",
+        "JuliusBrussee/caveman",
+        "akitaonrails/ai-memory",
+        "rohitg00/agentmemory",
+        "guhcostan/claude-mega-brain",
+        "Graphify-Labs/graphify",
+        "Egonex-AI/Understand-Anything",
+        "repowise-dev/repowise",
+        "braedonsaunders/codeflow",
+        "Memento-Teams/Memento"
+      ]
+    },
+    {
+      "id": "llm-rag",
+      "title": "📚 LLMs, RAG & Knowledge Bases",
+      "description": "RAG, knowledge bases, decision models and AI engineering learning material.",
+      "repos": [
+        "VectifyAI/OpenKB",
+        "VectifyAI/PageIndex",
+        "nashsu/llm_wiki",
+        "Yuning-J/CVE-KGRAG",
+        "jiyasiwach/cybersec-rag-copilot",
+        "nokia-applied-research/AnyJev",
+        "NandhaKishorM/laya",
+        "rohitg00/ai-engineering-from-scratch",
+        "deepbeepmeep/WanGP"
+      ]
+    },
+    {
+      "id": "soc-detection",
+      "title": "🔵 SOC, Detection & Blue Team",
+      "description": "Detection rules, agentic SOC, incident response and network monitoring.",
+      "repos": [
+        "elastic/detection-rules",
+        "Vigil-SOC/vigil",
+        "Hexastrike/PyrsistenceSniper",
+        "OFFENSAI/notyet",
+        "redcanaryco/atomic-red-team",
+        "stamparm/maltrail",
+        "owasp-modsecurity/ModSecurity",
+        "open-policy-agent/opa"
+      ]
+    },
+    {
+      "id": "threat-intel",
+      "title": "🕵️ Threat Intelligence & CVEs",
+      "description": "CTI sources, IOCs, CVE triage and threat modeling.",
+      "repos": [
+        "SOCRadarSTRU/STRU-threat-intel",
+        "fastfire/deepdarkCTI",
+        "BoaThor/CVE-Resources",
+        "OWASP/www-project-threatatlas",
+        "elceef/dnstwist",
+        "Mah3Sec/ForgeGuardian"
+      ]
+    },
+    {
+      "id": "honeypots",
+      "title": "🍯 Honeypots & Deception",
+      "description": "Classic and LLM-powered honeypots, deception platforms.",
+      "repos": [
+        "paralax/awesome-honeypots",
+        "beelzebub-labs/beelzebub",
+        "0x4D31/galah",
+        "telekom-security/tpotce"
+      ]
+    },
+    {
+      "id": "appsec",
+      "title": "🧪 AppSec & DevSecOps",
+      "description": "SAST, SCA, secret scanning, IaC scanners and vulnerability management.",
+      "repos": [
+        "opengrep/opengrep",
+        "semgrep/semgrep",
+        "aquasecurity/trivy",
+        "google/osv-scanner",
+        "bridgecrewio/checkov",
+        "betterleaks/betterleaks",
+        "DefectDojo/django-DefectDojo",
+        "CybeDefend/cybedefend",
+        "filipi86/drogonsec",
+        "owasp-noir/noir",
+        "mondoohq/cnspec",
+        "yandex/gixy",
+        "OWASP/www-project-api-security-testing-framework"
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": "☁️ Cloud Security & AWS",
+      "description": "AWS and cloud security, IAM, local emulators and adversary simulation.",
+      "repos": [
+        "brennocm/escalint",
+        "zoph-io/aws-security-survival-kit",
+        "RedTeamOperations/RedCloud-OS",
+        "floci-io/floci",
+        "sivchari/kumo"
+      ]
+    },
+    {
+      "id": "offensive",
+      "title": "🔴 Offensive Tools & Recon",
+      "description": "Recon, fuzzing, web exploitation and classic pentest tools.",
+      "repos": [
+        "mmarting/unwaf",
+        "mmarting/exifray",
+        "blacklanternsecurity/baddns",
+        "cc1a2b/JShunter",
+        "hahwul/jwt-hack",
+        "epi052/feroxbuster",
+        "swisskyrepo/SSRFmap",
+        "assetnote/php2shell-scanner",
+        "Ademking/php2shell-nuclei-templates",
+        "SanWRoot/USB2Shell-POC",
+        "martin-olivier/airgorah",
+        "unode/firefox_decrypt",
+        "Z4nzu/hackingtool",
+        "D4Vinci/Scrapling"
+      ]
+    },
+    {
+      "id": "wordlists",
+      "title": "🔑 Wordlists, Passwords & Bug Bounty",
+      "description": "Wordlists, Brazilian password leaks and bug bounty tips.",
+      "repos": [
+        "danielmiessler/SecLists",
+        "digininja/CeWL",
+        "HideMeBr/SambaTu",
+        "lvxzxn/sambapwned",
+        "KingOfBugbounty/KingOfBugBountyTips"
+      ]
+    },
+    {
+      "id": "active-directory",
+      "title": "🏢 Active Directory",
+      "description": "Active Directory labs, attack and defense.",
+      "repos": [
+        "Orange-Cyberdefense/GOAD",
+        "TheCyberDefenseGuy/active-directory-attack-and-defense",
+        "schorschii/LAPS4LINUX"
+      ]
+    },
+    {
+      "id": "labs",
+      "title": "🎓 Labs & Learning",
+      "description": "Practice environments, educational material and lab images.",
+      "repos": [
+        "lunalully/redvault",
+        "Samuel-Ziger/RedTeam-Essentials",
+        "hegdepavankumar/Cisco-Images-for-GNS3-and-EVE-NG",
+        "hackerspider1/hexbrainai.com"
+      ]
+    },
+    {
+      "id": "design",
+      "title": "🎨 Design, UI & Frontend",
+      "description": "Components, animations, design systems and design skills for agents.",
+      "repos": [
+        "DavidHDev/react-bits",
+        "Jakubantalik/transitions.dev",
+        "Leonxlnx/taste-skill",
+        "emilkowalski/skills",
+        "miqdadbadjuber/anti-slop",
+        "VoltAgent/awesome-design-md",
+        "google-labs-code/design.md"
+      ]
+    },
+    {
+      "id": "devtools",
+      "title": "🛠️ Developer Tools & Automation",
+      "description": "CLIs, automation, public APIs and self-hosted apps.",
+      "repos": [
+        "microsoft/playwright-cli",
+        "googleworkspace/cli",
+        "GAM-team/GAM",
+        "AykutSarac/jsoncrack.com",
+        "public-apis/public-apis",
+        "tw93/Pake",
+        "jhd3197/ServerKit",
+        "docusealco/docuseal",
+        "kiprotect/klaro"
+      ]
+    },
+    {
+      "id": "system",
+      "title": "💻 System & Utilities",
+      "description": "Windows/Linux utilities, virtualization and disk cleanup.",
+      "repos": [
+        "ChrisTitusTech/winutil",
+        "itsfatduck/optimizerDuck",
+        "winboat-org/winboat",
+        "harry0703/MangoDisk",
+        "elripalda/RecompLauncher"
+      ]
+    }
+  ],
+  "tag_rules": {
+    "ai": [
+      "llm",
+      "ai",
+      "agent",
+      "agentic",
+      "gpt",
+      "claude",
+      "codex",
+      "rag"
+    ],
+    "mcp": [
+      "mcp",
+      "model-context-protocol",
+      "model context protocol"
+    ],
+    "claude-code": [
+      "claude-code",
+      "claude code",
+      "claude"
+    ],
+    "red-team": [
+      "red-team",
+      "penetration",
+      "hacking",
+      "red teaming",
+      "redteam",
+      "red team",
+      "pentest",
+      "offensive",
+      "bug-bounty",
+      "bugbounty",
+      "exploit"
+    ],
+    "blue-team": [
+      "blue-team",
+      "blueteam",
+      "detection",
+      "soc",
+      "incident-response",
+      "threat-hunting",
+      "siem"
+    ],
+    "cloud": [
+      "aws",
+      "azure",
+      "gcp",
+      "cloud",
+      "kubernetes"
+    ],
+    "pt-br": [
+      "brasileir",
+      "pt-br",
+      "português",
+      "laboratório",
+      "versão brasileira",
+      "repositório educacional"
+    ]
+  }
+}
