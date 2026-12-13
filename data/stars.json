@@ -134,7 +134,7 @@
     "html_url": "https://github.com/togg53192-cmd/jailbreaks",
     "language": null,
     "pushed_at": "2026-12-11T01:10:39Z",
-    "stargazers_count": 27554,
+    "stargazers_count": 27555,
     "topics": []
   },
   {
@@ -515,7 +515,7 @@
     "html_url": "https://github.com/tt-a1i/archify",
     "language": "JavaScript",
     "pushed_at": "2026-12-12T20:11:02Z",
-    "stargazers_count": 108902,
+    "stargazers_count": 108909,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -589,7 +589,7 @@
     "html_url": "https://github.com/GoogleChrome/modern-web-guidance",
     "language": null,
     "pushed_at": "2026-12-07T15:00:41Z",
-    "stargazers_count": 30408,
+    "stargazers_count": 30410,
     "topics": []
   },
   {
@@ -629,7 +629,7 @@
     "full_name": "Vigil-SOC/vigil",
     "html_url": "https://github.com/Vigil-SOC/vigil",
     "language": "Python",
-    "pushed_at": "2026-12-13T00:21:37Z",
+    "pushed_at": "2026-12-13T00:34:06Z",
     "stargazers_count": 569,
     "topics": [
       "agentic-security",
@@ -661,7 +661,7 @@
     "html_url": "https://github.com/emilkowalski/skills",
     "language": "Markdown",
     "pushed_at": "2026-12-10T17:31:56Z",
-    "stargazers_count": 64977,
+    "stargazers_count": 64978,
     "topics": [
       "agent-skills",
       "animation",
@@ -827,7 +827,7 @@
     "html_url": "https://github.com/BaaRai/ARTEX",
     "language": "Go",
     "pushed_at": "2026-12-12T22:44:59Z",
-    "stargazers_count": 39207,
+    "stargazers_count": 39213,
     "topics": [
       "ai",
       "ai-agents",
@@ -897,7 +897,7 @@
     "full_name": "elripalda/RecompLauncher",
     "html_url": "https://github.com/elripalda/RecompLauncher",
     "language": "Rust",
-    "pushed_at": "2026-12-12T18:33:24Z",
+    "pushed_at": "2026-12-13T00:35:42Z",
     "stargazers_count": 5824,
     "topics": []
   },
@@ -997,7 +997,7 @@
     "html_url": "https://github.com/AgriciDaniel/claude-seo",
     "language": "Python",
     "pushed_at": "2026-12-12T20:13:40Z",
-    "stargazers_count": 35626,
+    "stargazers_count": 35627,
     "topics": [
       "ai",
       "ai-seo",
@@ -1114,7 +1114,7 @@
     "html_url": "https://github.com/harry0703/MangoDisk",
     "language": "Rust",
     "pushed_at": "2026-12-10T04:37:49Z",
-    "stargazers_count": 6993,
+    "stargazers_count": 6994,
     "topics": [
       "app-uninstaller",
       "cache-cleaner",
@@ -1509,7 +1509,7 @@
     "html_url": "https://github.com/obra/superpowers",
     "language": "Shell",
     "pushed_at": "2026-12-12T00:33:23Z",
-    "stargazers_count": 336880,
+    "stargazers_count": 336883,
     "topics": [
       "ai",
       "brainstorming",
@@ -1527,7 +1527,7 @@
     "full_name": "anomalyco/opencode",
     "html_url": "https://github.com/anomalyco/opencode",
     "language": "TypeScript",
-    "pushed_at": "2026-12-12T23:59:31Z",
+    "pushed_at": "2026-12-13T00:32:14Z",
     "stargazers_count": 232666,
     "topics": []
   },
@@ -1580,7 +1580,7 @@
     "html_url": "https://github.com/VectifyAI/PageIndex",
     "language": "Python",
     "pushed_at": "2026-12-12T19:10:19Z",
-    "stargazers_count": 41057,
+    "stargazers_count": 41058,
     "topics": [
       "agentic-ai",
       "agents",
@@ -1603,7 +1603,7 @@
     "html_url": "https://github.com/miqdadbadjuber/anti-slop",
     "language": "Python",
     "pushed_at": "2026-12-06T10:38:11Z",
-    "stargazers_count": 11297,
+    "stargazers_count": 11298,
     "topics": [
       "accessibility",
       "agent-skills",
@@ -1902,7 +1902,7 @@
     "html_url": "https://github.com/fastfire/deepdarkCTI",
     "language": null,
     "pushed_at": "2026-12-12T08:14:19Z",
-    "stargazers_count": 7655,
+    "stargazers_count": 7656,
     "topics": [
       "cti",
       "cyberhunter",
@@ -1988,7 +1988,7 @@
     "html_url": "https://github.com/google/skills",
     "language": "Python",
     "pushed_at": "2026-12-11T21:51:25Z",
-    "stargazers_count": 26006,
+    "stargazers_count": 26007,
     "topics": [
       "google",
       "googlecloud",
@@ -2002,7 +2002,7 @@
     "html_url": "https://github.com/openai/skills",
     "language": "Python",
     "pushed_at": "2026-10-28T17:31:41Z",
-    "stargazers_count": 29491,
+    "stargazers_count": 29493,
     "topics": []
   },
   {
@@ -2031,7 +2031,7 @@
     "html_url": "https://github.com/addyosmani/agent-skills",
     "language": "JavaScript",
     "pushed_at": "2026-12-03T05:46:19Z",
-    "stargazers_count": 124377,
+    "stargazers_count": 124378,
     "topics": [
       "agent-skills",
       "antigravity",
@@ -2048,7 +2048,7 @@
     "html_url": "https://github.com/cloudflare/security-audit-skill",
     "language": "JavaScript",
     "pushed_at": "2026-12-09T20:51:48Z",
-    "stargazers_count": 86299,
+    "stargazers_count": 86300,
     "topics": []
   },
   {
@@ -2070,7 +2070,7 @@
     "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
     "language": "Python",
     "pushed_at": "2026-12-12T19:05:16Z",
-    "stargazers_count": 37874,
+    "stargazers_count": 37875,
     "topics": [
       "ai-security",
       "anthropic",
@@ -2097,7 +2097,7 @@
     "html_url": "https://github.com/deepseek-ai/deepseek-harness",
     "language": "TypeScript",
     "pushed_at": "2026-12-12T11:33:26Z",
-    "stargazers_count": 294038,
+    "stargazers_count": 294039,
     "topics": [
       "ai-agents",
       "cordis",
@@ -2122,7 +2122,7 @@
     "html_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
     "language": "Python",
     "pushed_at": "2026-12-12T19:56:01Z",
-    "stargazers_count": 83103,
+    "stargazers_count": 83104,
     "topics": [
       "agents",
       "ai",
@@ -2729,7 +2729,7 @@
     "html_url": "https://github.com/affaan-m/ECC",
     "language": "JavaScript",
     "pushed_at": "2026-12-10T04:25:46Z",
-    "stargazers_count": 321838,
+    "stargazers_count": 321841,
     "topics": [
       "ai-agents",
       "anthropic",
@@ -2748,7 +2748,7 @@
     "html_url": "https://github.com/D4Vinci/Scrapling",
     "language": "Python",
     "pushed_at": "2026-12-12T19:24:15Z",
-    "stargazers_count": 109176,
+    "stargazers_count": 109177,
     "topics": [
       "ai",
       "ai-scraping",
