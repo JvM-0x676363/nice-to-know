@@ -168,19 +168,17 @@ def main() -> int:
                           "description": "New stars. Add them to a category in categories.json."},
                          unsorted))
 
-    growth_note = (f"**Growth** is stars gained since {base_day}." if base_day
-                   else "**Growth** fills in after the next daily update.")
     trending = sorted((r for r in stars if (delta(r) or 0) > 0), key=delta, reverse=True)[:TRENDING_COUNT]
 
     lines = [
-        "# ⭐ Awesome Stars",
+        "# ⭐ Nice to Know",
         "",
         f"Repositories I starred on GitHub, organized by topic. "
         f"**{len(stars)} repositories** in **{sum(1 for _, r in sections if r)} categories**.",
         "",
         f"Updated automatically every day (last run {today}) · tag index in [TAGS.md](TAGS.md)",
         "",
-        f"{growth_note} **Activity** is the last push: 🟢 within 30 days · 🟡 within 6 months · 🔴 older.",
+        "**Activity** is the last push: 🟢 within 30 days · 🟡 within 6 months · 🔴 older.",
         "",
         "## Contents",
         "",
@@ -204,15 +202,15 @@ def main() -> int:
         if not repos:
             continue
         lines += [f"## {cat['title']}", "", f"_{cat['description']}_", "",
-                  "| Repository | Description | Language | Stars | Growth | Activity | Tags |",
-                  "|---|---|---|---:|---:|---|---|"]
+                  "| Repository | Description | Language | Stars | Activity | Tags |",
+                  "|---|---|---|---:|---|---|"]
         for repo in repos:
             tags = compute_tags(repo, rules)
             for t in tags:
                 tag_index[t].append(repo)
             lines.append(
                 f"| [{repo['full_name']}]({repo['html_url']}) | {md_escape(repo.get('description') or '—')} | "
-                f"{repo.get('language') or '—'} | {compact(repo['stargazers_count'])} | {growth_str(delta(repo))} | "
+                f"{repo.get('language') or '—'} | {compact(repo['stargazers_count'])} | "
                 f"{activity(repo, now)} | {' '.join(f'`{t}`' for t in tags)} |")
         lines += ["", "[↑ back to contents](#contents)", ""]
 
