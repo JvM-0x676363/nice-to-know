@@ -96,8 +96,19 @@ def activity(repo: dict, now: datetime) -> str:
     return f"{dot} {ago}"
 
 
+MD_SPECIAL = re.compile(r"([\\`*_\[\]()#!|~])")
+
+
 def md_escape(text: str) -> str:
-    return text.replace("|", "\\|").replace("\n", " ").replace("\r", " ").strip()
+    """Neutralizes third-party text: no HTML, links, images or table breaks."""
+    text = re.sub(r"\s+", " ", text).strip()
+    text = text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    return MD_SPECIAL.sub(r"\\\1", text)
+
+
+def safe_url(repo: dict) -> str:
+    url = repo.get("html_url") or ""
+    return url if url.startswith("https://github.com/") else f"https://github.com/{repo['full_name']}"
 
 
 def anchor(title: str) -> str:
@@ -178,6 +189,8 @@ def main() -> int:
         "",
         f"Updated automatically every day (last run {today}) · tag index in [TAGS.md](TAGS.md)",
         "",
+        "> This is a personal list. It does not accept issues or pull requests.",
+        "",
         "**Activity** is the last push: 🟢 within 30 days · 🟡 within 6 months · 🔴 older.",
         "",
         "## Contents",
@@ -194,7 +207,7 @@ def main() -> int:
         lines += ["## 🔥 Trending", "", f"_Fastest-growing starred repositories since {base_day}._", "",
                   "| Repository | Growth | Stars | Language |", "|---|---:|---:|---|"]
         for repo in trending:
-            lines.append(f"| [{repo['full_name']}]({repo['html_url']}) | {growth_str(delta(repo))} | "
+            lines.append(f"| [{repo['full_name']}]({safe_url(repo)}) | {growth_str(delta(repo))} | "
                          f"{compact(repo['stargazers_count'])} | {repo.get('language') or '—'} |")
         lines += ["", "[↑ back to contents](#contents)", ""]
 
@@ -209,7 +222,7 @@ def main() -> int:
             for t in tags:
                 tag_index[t].append(repo)
             lines.append(
-                f"| [{repo['full_name']}]({repo['html_url']}) | {md_escape(repo.get('description') or '—')} | "
+                f"| [{repo['full_name']}]({safe_url(repo)}) | {md_escape(repo.get('description') or '—')} | "
                 f"{repo.get('language') or '—'} | {compact(repo['stargazers_count'])} | "
                 f"{activity(repo, now)} | {' '.join(f'`{t}`' for t in tags)} |")
         lines += ["", "[↑ back to contents](#contents)", ""]
@@ -224,7 +237,7 @@ def main() -> int:
         tag_lines += [f"## {tag}", ""]
         for repo in sorted(tag_index[tag], key=lambda r: r["full_name"].lower()):
             desc = md_escape(repo.get("description") or "")
-            tag_lines.append(f"- [{repo['full_name']}]({repo['html_url']})" + (f": {desc}" if desc else ""))
+            tag_lines.append(f"- [{repo['full_name']}]({safe_url(repo)})" + (f": {desc}" if desc else ""))
         tag_lines.append("")
     (ROOT / "TAGS.md").write_text("\n".join(tag_lines), encoding="utf-8")
 

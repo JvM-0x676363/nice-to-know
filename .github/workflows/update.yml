@@ -10,8 +10,7 @@ on:
       - categories.json
       - generate.py
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: update-stars
@@ -19,8 +18,12 @@ concurrency:
 
 jobs:
   update:
+    # skip in forks and on any branch other than main
+    if: github.repository == 'JvM-0x676363/nice-to-know' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
