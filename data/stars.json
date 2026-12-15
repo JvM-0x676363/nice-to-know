@@ -5,8 +5,8 @@
     "full_name": "andypitcher/ponytail-sec",
     "html_url": "https://github.com/andypitcher/ponytail-sec",
     "language": "Shell",
-    "pushed_at": "2026-12-10T12:27:27Z",
-    "stargazers_count": 84,
+    "pushed_at": "2026-12-14T12:07:03Z",
+    "stargazers_count": 87,
     "topics": [
       "agent-skills",
       "ai-security",
@@ -57,7 +57,7 @@
     "html_url": "https://github.com/lithnet/ad-password-protection",
     "language": "C#",
     "pushed_at": "2026-10-24T22:18:30Z",
-    "stargazers_count": 584,
+    "stargazers_count": 585,
     "topics": [
       "active-directory",
       "lithnet-password-protection",
@@ -74,7 +74,7 @@
     "html_url": "https://github.com/mmarting/unwaf",
     "language": "Go",
     "pushed_at": "2026-02-22T09:43:48Z",
-    "stargazers_count": 198,
+    "stargazers_count": 197,
     "topics": []
   },
   {
@@ -94,7 +94,7 @@
     "html_url": "https://github.com/VectifyAI/OpenKB",
     "language": "Python",
     "pushed_at": "2026-07-22T03:45:16Z",
-    "stargazers_count": 5074,
+    "stargazers_count": 5077,
     "topics": [
       "agents",
       "ai",
@@ -120,8 +120,8 @@
     "full_name": "headroomlabs-ai/headroom",
     "html_url": "https://github.com/headroomlabs-ai/headroom",
     "language": "Python",
-    "pushed_at": "2026-12-13T05:33:50Z",
-    "stargazers_count": 82030,
+    "pushed_at": "2026-12-15T01:44:42Z",
+    "stargazers_count": 82093,
     "topics": [
       "agent",
       "ai",
@@ -152,7 +152,7 @@
     "html_url": "https://github.com/knowbe4/frieren-dast-ai",
     "language": "Python",
     "pushed_at": "2026-12-11T19:20:36Z",
-    "stargazers_count": 52,
+    "stargazers_count": 53,
     "topics": []
   },
   {
@@ -162,7 +162,7 @@
     "html_url": "https://github.com/anthropics/claude-code-security-review",
     "language": "Python",
     "pushed_at": "2026-02-11T18:01:23Z",
-    "stargazers_count": 7344,
+    "stargazers_count": 7353,
     "topics": []
   },
   {
@@ -201,8 +201,8 @@
     "full_name": "togg53192-cmd/jailbreaks",
     "html_url": "https://github.com/togg53192-cmd/jailbreaks",
     "language": null,
-    "pushed_at": "2026-12-11T01:10:39Z",
-    "stargazers_count": 27752,
+    "pushed_at": "2026-12-14T21:33:19Z",
+    "stargazers_count": 28010,
     "topics": []
   },
   {
@@ -212,7 +212,7 @@
     "html_url": "https://github.com/uber/ADR",
     "language": "Python",
     "pushed_at": "2026-12-12T23:34:03Z",
-    "stargazers_count": 2177,
+    "stargazers_count": 2178,
     "topics": [
       "agent-security",
       "ai-agents",
@@ -236,7 +236,7 @@
     "html_url": "https://github.com/marc-shade/world-intel-mcp",
     "language": "Python",
     "pushed_at": "2026-10-18T19:44:29Z",
-    "stargazers_count": 1106,
+    "stargazers_count": 1109,
     "topics": [
       "ai-tools",
       "ai-watch",
@@ -276,7 +276,7 @@
     "full_name": "elastic/detection-rules",
     "html_url": "https://github.com/elastic/detection-rules",
     "language": "Python",
-    "pushed_at": "2026-12-13T14:26:36Z",
+    "pushed_at": "2026-12-14T22:12:07Z",
     "stargazers_count": 3045,
     "topics": [
       "threat-detection",
@@ -325,7 +325,7 @@
     "html_url": "https://github.com/hegdepavankumar/Cisco-Images-for-GNS3-and-EVE-NG",
     "language": "HTML",
     "pushed_at": "2025-03-14T14:35:06Z",
-    "stargazers_count": 3081,
+    "stargazers_count": 3080,
     "topics": [
       "checkpoint-firewall",
       "cisco",
@@ -355,8 +355,8 @@
     "full_name": "agent-substrate/substrate",
     "html_url": "https://github.com/agent-substrate/substrate",
     "language": "Go",
-    "pushed_at": "2026-12-13T08:34:19Z",
-    "stargazers_count": 9012,
+    "pushed_at": "2026-12-15T01:42:51Z",
+    "stargazers_count": 9051,
     "topics": [
       "agents",
       "cncf",
@@ -370,7 +370,7 @@
     "html_url": "https://github.com/Stanford-Trinity/ARTEMIS",
     "language": "Rust",
     "pushed_at": "2026-04-14T03:48:20Z",
-    "stargazers_count": 587,
+    "stargazers_count": 588,
     "topics": [
       "ai",
       "ai-agents",
@@ -400,8 +400,8 @@
     "full_name": "aws/agent-toolkit-for-aws",
     "html_url": "https://github.com/aws/agent-toolkit-for-aws",
     "language": "Python",
-    "pushed_at": "2026-12-13T19:41:33Z",
-    "stargazers_count": 3812,
+    "pushed_at": "2026-12-14T23:04:20Z",
+    "stargazers_count": 3818,
     "topics": []
   },
   {
@@ -411,7 +411,7 @@
     "html_url": "https://github.com/M507/AI-SOC-Agent",
     "language": "Python",
     "pushed_at": "2026-11-08T22:55:01Z",
-    "stargazers_count": 77,
+    "stargazers_count": 79,
     "topics": [
       "agentic-soc",
       "ai-agent",
@@ -440,8 +440,8 @@
     "full_name": "owasp-noir/noir",
     "html_url": "https://github.com/owasp-noir/noir",
     "language": "Crystal",
-    "pushed_at": "2026-12-13T10:23:44Z",
-    "stargazers_count": 1629,
+    "pushed_at": "2026-12-14T05:38:03Z",
+    "stargazers_count": 1654,
     "topics": [
       "api-security",
       "attack-surfaces",
@@ -463,7 +463,7 @@
     "html_url": "https://github.com/paralax/awesome-honeypots",
     "language": "Python",
     "pushed_at": "2026-06-01T14:15:45Z",
-    "stargazers_count": 10736,
+    "stargazers_count": 10742,
     "topics": [
       "awesome",
       "awesome-list",
@@ -479,7 +479,7 @@
     "html_url": "https://github.com/visa/visa-vulnerability-agentic-harness",
     "language": "Python",
     "pushed_at": "2026-11-21T05:53:33Z",
-    "stargazers_count": 3266,
+    "stargazers_count": 3281,
     "topics": []
   },
   {
@@ -489,7 +489,7 @@
     "html_url": "https://github.com/NebuSec/ArtexPot",
     "language": "Python",
     "pushed_at": "2026-12-01T15:02:46Z",
-    "stargazers_count": 1442,
+    "stargazers_count": 1477,
     "topics": []
   },
   {
@@ -498,7 +498,7 @@
     "full_name": "beelzebub-labs/beelzebub",
     "html_url": "https://github.com/beelzebub-labs/beelzebub",
     "language": "Go",
-    "pushed_at": "2026-12-11T02:41:49Z",
+    "pushed_at": "2026-12-14T02:42:02Z",
     "stargazers_count": 2298,
     "topics": [
       "acis",
@@ -547,8 +547,8 @@
     "full_name": "opengrep/opengrep",
     "html_url": "https://github.com/opengrep/opengrep",
     "language": "OCaml",
-    "pushed_at": "2026-12-11T18:14:42Z",
-    "stargazers_count": 3499,
+    "pushed_at": "2026-12-15T00:09:50Z",
+    "stargazers_count": 3509,
     "topics": []
   },
   {
@@ -557,8 +557,8 @@
     "full_name": "CybeDefend/cybedefend",
     "html_url": "https://github.com/CybeDefend/cybedefend",
     "language": "TypeScript",
-    "pushed_at": "2026-12-08T13:43:31Z",
-    "stargazers_count": 560,
+    "pushed_at": "2026-12-14T13:55:17Z",
+    "stargazers_count": 562,
     "topics": [
       "ai-agents",
       "appsec",
@@ -582,8 +582,8 @@
     "full_name": "tt-a1i/archify",
     "html_url": "https://github.com/tt-a1i/archify",
     "language": "JavaScript",
-    "pushed_at": "2026-12-13T17:47:00Z",
-    "stargazers_count": 109590,
+    "pushed_at": "2026-12-15T00:11:07Z",
+    "stargazers_count": 110368,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -614,7 +614,7 @@
     "html_url": "https://github.com/telekom-security/tpotce",
     "language": "Shell",
     "pushed_at": "2026-12-12T13:40:27Z",
-    "stargazers_count": 9848,
+    "stargazers_count": 9851,
     "topics": [
       "deception",
       "docker",
@@ -656,8 +656,8 @@
     "full_name": "GoogleChrome/modern-web-guidance",
     "html_url": "https://github.com/GoogleChrome/modern-web-guidance",
     "language": null,
-    "pushed_at": "2026-12-07T15:00:41Z",
-    "stargazers_count": 30520,
+    "pushed_at": "2026-12-14T14:55:30Z",
+    "stargazers_count": 30664,
     "topics": []
   },
   {
@@ -666,7 +666,7 @@
     "full_name": "BoaThor/CVE-Resources",
     "html_url": "https://github.com/BoaThor/CVE-Resources",
     "language": "C#",
-    "pushed_at": "2026-12-13T12:17:09Z",
+    "pushed_at": "2026-12-14T05:48:22Z",
     "stargazers_count": 28,
     "topics": [
       "blue-team",
@@ -697,8 +697,8 @@
     "full_name": "Vigil-SOC/vigil",
     "html_url": "https://github.com/Vigil-SOC/vigil",
     "language": "Python",
-    "pushed_at": "2026-12-13T16:36:34Z",
-    "stargazers_count": 571,
+    "pushed_at": "2026-12-15T01:45:36Z",
+    "stargazers_count": 576,
     "topics": [
       "agentic-security",
       "agentic-soc",
@@ -729,7 +729,7 @@
     "html_url": "https://github.com/emilkowalski/skills",
     "language": "Markdown",
     "pushed_at": "2026-12-13T12:40:03Z",
-    "stargazers_count": 65131,
+    "stargazers_count": 65396,
     "topics": [
       "agent-skills",
       "animation",
@@ -745,8 +745,8 @@
     "full_name": "sresarehumantoo/ARTEX-CC",
     "html_url": "https://github.com/sresarehumantoo/ARTEX-CC",
     "language": "Go",
-    "pushed_at": "2026-12-13T19:33:25Z",
-    "stargazers_count": 574,
+    "pushed_at": "2026-12-13T23:55:38Z",
+    "stargazers_count": 580,
     "topics": [
       "ai-security",
       "autonomous-pentesting",
@@ -830,7 +830,7 @@
     "html_url": "https://github.com/SnailSploit/Claude-Red",
     "language": "Python",
     "pushed_at": "2026-11-17T14:13:12Z",
-    "stargazers_count": 12135,
+    "stargazers_count": 12162,
     "topics": [
       "claude-ai",
       "claude-pt",
@@ -863,8 +863,8 @@
     "full_name": "ThreatDefence/agentic-attack-detections",
     "html_url": "https://github.com/ThreatDefence/agentic-attack-detections",
     "language": "Python",
-    "pushed_at": "2026-12-13T02:47:34Z",
-    "stargazers_count": 2048,
+    "pushed_at": "2026-12-14T21:23:10Z",
+    "stargazers_count": 2104,
     "topics": [
       "agentic-ai",
       "ai-security",
@@ -894,8 +894,8 @@
     "full_name": "BaaRai/ARTEX",
     "html_url": "https://github.com/BaaRai/ARTEX",
     "language": "Go",
-    "pushed_at": "2026-12-13T15:00:20Z",
-    "stargazers_count": 40156,
+    "pushed_at": "2026-12-15T00:56:50Z",
+    "stargazers_count": 41656,
     "topics": [
       "ai",
       "ai-agents",
@@ -926,7 +926,7 @@
     "html_url": "https://github.com/Orange-Cyberdefense/GOAD",
     "language": "PowerShell",
     "pushed_at": "2026-10-23T22:21:10Z",
-    "stargazers_count": 8738,
+    "stargazers_count": 8826,
     "topics": [
       "active-directory",
       "ansible",
@@ -965,8 +965,8 @@
     "full_name": "elripalda/RecompLauncher",
     "html_url": "https://github.com/elripalda/RecompLauncher",
     "language": "Rust",
-    "pushed_at": "2026-12-13T02:37:59Z",
-    "stargazers_count": 5930,
+    "pushed_at": "2026-12-14T13:41:21Z",
+    "stargazers_count": 6063,
     "topics": []
   },
   {
@@ -997,7 +997,7 @@
     "html_url": "https://github.com/DavidHDev/react-bits",
     "language": "JavaScript",
     "pushed_at": "2026-12-06T21:38:46Z",
-    "stargazers_count": 54183,
+    "stargazers_count": 54253,
     "topics": [
       "3d",
       "animations",
@@ -1024,7 +1024,7 @@
     "html_url": "https://github.com/Jakubantalik/transitions.dev",
     "language": "HTML",
     "pushed_at": "2026-12-09T12:43:11Z",
-    "stargazers_count": 6861,
+    "stargazers_count": 6877,
     "topics": [
       "design",
       "motion",
@@ -1042,8 +1042,8 @@
     "full_name": "Leonxlnx/taste-skill",
     "html_url": "https://github.com/Leonxlnx/taste-skill",
     "language": "JavaScript",
-    "pushed_at": "2026-12-13T21:33:15Z",
-    "stargazers_count": 128947,
+    "pushed_at": "2026-12-15T01:43:42Z",
+    "stargazers_count": 129330,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -1064,8 +1064,8 @@
     "full_name": "AgriciDaniel/claude-seo",
     "html_url": "https://github.com/AgriciDaniel/claude-seo",
     "language": "Python",
-    "pushed_at": "2026-12-13T14:50:57Z",
-    "stargazers_count": 35711,
+    "pushed_at": "2026-12-14T23:42:22Z",
+    "stargazers_count": 35853,
     "topics": [
       "ai",
       "ai-seo",
@@ -1093,7 +1093,7 @@
     "html_url": "https://github.com/kiprotect/klaro",
     "language": "JavaScript",
     "pushed_at": "2025-03-27T13:59:10Z",
-    "stargazers_count": 1532,
+    "stargazers_count": 1534,
     "topics": [
       "ccpa",
       "cmp",
@@ -1119,8 +1119,8 @@
     "full_name": "gogoymh/auto-ontology-mcp",
     "html_url": "https://github.com/gogoymh/auto-ontology-mcp",
     "language": "Python",
-    "pushed_at": "2026-12-13T10:51:30Z",
-    "stargazers_count": 599,
+    "pushed_at": "2026-12-15T01:09:27Z",
+    "stargazers_count": 604,
     "topics": [
       "chatgpt",
       "claude",
@@ -1172,7 +1172,7 @@
     "html_url": "https://github.com/nashsu/llm_wiki",
     "language": "TypeScript",
     "pushed_at": "2026-10-21T11:17:29Z",
-    "stargazers_count": 22241,
+    "stargazers_count": 22273,
     "topics": []
   },
   {
@@ -1182,7 +1182,7 @@
     "html_url": "https://github.com/harry0703/MangoDisk",
     "language": "Rust",
     "pushed_at": "2026-12-13T14:08:36Z",
-    "stargazers_count": 7066,
+    "stargazers_count": 7129,
     "topics": [
       "app-uninstaller",
       "cache-cleaner",
@@ -1213,7 +1213,7 @@
     "html_url": "https://github.com/AykutSarac/jsoncrack.com",
     "language": "TypeScript",
     "pushed_at": "2026-12-13T18:28:57Z",
-    "stargazers_count": 44720,
+    "stargazers_count": 44725,
     "topics": [
       "csv",
       "diagrams",
@@ -1279,8 +1279,8 @@
     "full_name": "NVIDIA/garak",
     "html_url": "https://github.com/NVIDIA/garak",
     "language": "Python",
-    "pushed_at": "2026-12-11T21:06:21Z",
-    "stargazers_count": 10419,
+    "pushed_at": "2026-12-14T23:26:20Z",
+    "stargazers_count": 10439,
     "topics": [
       "ai",
       "llm-evaluation",
@@ -1295,8 +1295,8 @@
     "full_name": "microsoft/PyRIT",
     "html_url": "https://github.com/microsoft/PyRIT",
     "language": "Python",
-    "pushed_at": "2026-12-12T22:29:42Z",
-    "stargazers_count": 5348,
+    "pushed_at": "2026-12-15T00:35:24Z",
+    "stargazers_count": 5357,
     "topics": [
       "ai-attacks",
       "ai-evals",
@@ -1326,8 +1326,8 @@
     "full_name": "martin-olivier/airgorah",
     "html_url": "https://github.com/martin-olivier/airgorah",
     "language": "Rust",
-    "pushed_at": "2026-12-10T19:32:02Z",
-    "stargazers_count": 7697,
+    "pushed_at": "2026-12-14T19:32:00Z",
+    "stargazers_count": 7760,
     "topics": [
       "gui",
       "kali",
@@ -1366,8 +1366,8 @@
     "full_name": "rtk-ai/rtk",
     "html_url": "https://github.com/rtk-ai/rtk",
     "language": "Rust",
-    "pushed_at": "2026-12-13T20:47:24Z",
-    "stargazers_count": 89776,
+    "pushed_at": "2026-12-14T21:56:38Z",
+    "stargazers_count": 89898,
     "topics": [
       "agentic-coding",
       "ai-coding",
@@ -1391,7 +1391,7 @@
     "html_url": "https://github.com/nokia-applied-research/AnyJev",
     "language": "Python",
     "pushed_at": "2026-10-21T20:30:58Z",
-    "stargazers_count": 1736,
+    "stargazers_count": 1737,
     "topics": [
       "calibration",
       "decision-model",
@@ -1409,8 +1409,8 @@
     "full_name": "akitaonrails/ai-memory",
     "html_url": "https://github.com/akitaonrails/ai-memory",
     "language": "Rust",
-    "pushed_at": "2026-12-12T16:13:11Z",
-    "stargazers_count": 17005,
+    "pushed_at": "2026-12-14T19:48:49Z",
+    "stargazers_count": 17025,
     "topics": []
   },
   {
@@ -1419,8 +1419,8 @@
     "full_name": "open-policy-agent/opa",
     "html_url": "https://github.com/open-policy-agent/opa",
     "language": "Go",
-    "pushed_at": "2026-12-12T03:51:26Z",
-    "stargazers_count": 12582,
+    "pushed_at": "2026-12-14T22:24:48Z",
+    "stargazers_count": 12588,
     "topics": [
       "authorization",
       "cloud-native",
@@ -1438,7 +1438,7 @@
     "full_name": "owasp-modsecurity/ModSecurity",
     "html_url": "https://github.com/owasp-modsecurity/ModSecurity",
     "language": "C++",
-    "pushed_at": "2026-12-13T17:36:06Z",
+    "pushed_at": "2026-12-14T12:34:14Z",
     "stargazers_count": 9915,
     "topics": [
       "apache",
@@ -1455,7 +1455,7 @@
     "html_url": "https://github.com/blader/napkin",
     "language": null,
     "pushed_at": "2026-02-21T01:02:32Z",
-    "stargazers_count": 834,
+    "stargazers_count": 835,
     "topics": []
   },
   {
@@ -1464,8 +1464,8 @@
     "full_name": "microsoft/playwright-cli",
     "html_url": "https://github.com/microsoft/playwright-cli",
     "language": "TypeScript",
-    "pushed_at": "2026-12-10T22:28:10Z",
-    "stargazers_count": 16009,
+    "pushed_at": "2026-12-15T00:16:19Z",
+    "stargazers_count": 16027,
     "topics": [
       "playwright"
     ]
@@ -1477,7 +1477,7 @@
     "html_url": "https://github.com/VoltAgent/awesome-design-md",
     "language": null,
     "pushed_at": "2026-12-11T11:18:58Z",
-    "stargazers_count": 140094,
+    "stargazers_count": 140577,
     "topics": [
       "awesome-list",
       "design-md",
@@ -1496,8 +1496,8 @@
     "full_name": "Graphify-Labs/graphify",
     "html_url": "https://github.com/Graphify-Labs/graphify",
     "language": "Python",
-    "pushed_at": "2026-12-12T06:51:48Z",
-    "stargazers_count": 160575,
+    "pushed_at": "2026-12-13T21:58:48Z",
+    "stargazers_count": 160992,
     "topics": [
       "ai-agents",
       "antigravity",
@@ -1528,7 +1528,7 @@
     "html_url": "https://github.com/JuliusBrussee/caveman",
     "language": "Go",
     "pushed_at": "2026-12-08T21:35:11Z",
-    "stargazers_count": 126564,
+    "stargazers_count": 126786,
     "topics": [
       "ai",
       "anthropic",
@@ -1549,7 +1549,7 @@
     "html_url": "https://github.com/Egonex-AI/Understand-Anything",
     "language": "TypeScript",
     "pushed_at": "2026-12-13T19:53:50Z",
-    "stargazers_count": 96332,
+    "stargazers_count": 96422,
     "topics": [
       "antigravity-skills",
       "business-knowledge",
@@ -1577,7 +1577,7 @@
     "html_url": "https://github.com/obra/superpowers",
     "language": "Shell",
     "pushed_at": "2026-12-12T00:33:23Z",
-    "stargazers_count": 337272,
+    "stargazers_count": 337894,
     "topics": [
       "ai",
       "brainstorming",
@@ -1595,8 +1595,8 @@
     "full_name": "anomalyco/opencode",
     "html_url": "https://github.com/anomalyco/opencode",
     "language": "Rust",
-    "pushed_at": "2026-12-13T21:36:23Z",
-    "stargazers_count": 232837,
+    "pushed_at": "2026-12-15T01:42:50Z",
+    "stargazers_count": 233108,
     "topics": []
   },
   {
@@ -1606,7 +1606,7 @@
     "html_url": "https://github.com/virgiliojr94/book-to-skill",
     "language": "Python",
     "pushed_at": "2026-12-13T21:21:54Z",
-    "stargazers_count": 40304,
+    "stargazers_count": 40361,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -1647,8 +1647,8 @@
     "full_name": "VectifyAI/PageIndex",
     "html_url": "https://github.com/VectifyAI/PageIndex",
     "language": "Python",
-    "pushed_at": "2026-12-13T14:26:22Z",
-    "stargazers_count": 41227,
+    "pushed_at": "2026-12-14T04:22:57Z",
+    "stargazers_count": 41304,
     "topics": [
       "agentic-ai",
       "agents",
@@ -1671,7 +1671,7 @@
     "html_url": "https://github.com/miqdadbadjuber/anti-slop",
     "language": "Python",
     "pushed_at": "2026-12-13T01:38:11Z",
-    "stargazers_count": 11351,
+    "stargazers_count": 11425,
     "topics": [
       "accessibility",
       "agent-skills",
@@ -1691,8 +1691,8 @@
     "full_name": "Armur-Ai/Pentest-Swarm-AI",
     "html_url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
     "language": "Go",
-    "pushed_at": "2026-12-12T09:45:11Z",
-    "stargazers_count": 3530,
+    "pushed_at": "2026-12-14T09:24:17Z",
+    "stargazers_count": 3538,
     "topics": [
       "agentic-ai",
       "ai-agents",
@@ -1723,7 +1723,7 @@
     "html_url": "https://github.com/googleworkspace/cli",
     "language": "Rust",
     "pushed_at": "2026-12-11T01:12:50Z",
-    "stargazers_count": 32756,
+    "stargazers_count": 32778,
     "topics": [
       "agent-skills",
       "ai-agent",
@@ -1749,8 +1749,8 @@
     "full_name": "jhd3197/ServerKit",
     "html_url": "https://github.com/jhd3197/ServerKit",
     "language": "Python",
-    "pushed_at": "2026-12-13T05:50:53Z",
-    "stargazers_count": 1890,
+    "pushed_at": "2026-12-14T20:54:22Z",
+    "stargazers_count": 1893,
     "topics": [
       "astra",
       "cloudflare",
@@ -1783,8 +1783,8 @@
     "full_name": "NandhaKishorM/laya",
     "html_url": "https://github.com/NandhaKishorM/laya",
     "language": "Python",
-    "pushed_at": "2026-12-12T16:22:09Z",
-    "stargazers_count": 36332,
+    "pushed_at": "2026-12-14T20:48:33Z",
+    "stargazers_count": 36353,
     "topics": [
       "calibration",
       "classification",
@@ -1807,8 +1807,8 @@
     "full_name": "repowise-dev/repowise",
     "html_url": "https://github.com/repowise-dev/repowise",
     "language": "Python",
-    "pushed_at": "2026-12-13T19:10:37Z",
-    "stargazers_count": 8598,
+    "pushed_at": "2026-12-14T21:29:23Z",
+    "stargazers_count": 8605,
     "topics": [
       "agentic-coding",
       "claude-code",
@@ -1838,8 +1838,8 @@
     "full_name": "GAM-team/GAM",
     "html_url": "https://github.com/GAM-team/GAM",
     "language": "Python",
-    "pushed_at": "2026-12-13T18:27:48Z",
-    "stargazers_count": 4440,
+    "pushed_at": "2026-12-14T18:34:07Z",
+    "stargazers_count": 4442,
     "topics": [
       "gam",
       "google",
@@ -1862,8 +1862,8 @@
     "full_name": "alibaba/open-code-review",
     "html_url": "https://github.com/alibaba/open-code-review",
     "language": "Go",
-    "pushed_at": "2026-12-12T05:25:26Z",
-    "stargazers_count": 59348,
+    "pushed_at": "2026-12-14T16:24:34Z",
+    "stargazers_count": 59424,
     "topics": [
       "agent",
       "agent-skills",
@@ -1880,7 +1880,7 @@
     "html_url": "https://github.com/elder-plinius/CL4R1T4S",
     "language": null,
     "pushed_at": "2026-11-09T23:48:58Z",
-    "stargazers_count": 54068,
+    "stargazers_count": 54080,
     "topics": [
       "agents",
       "ai",
@@ -1910,8 +1910,8 @@
     "full_name": "google/osv-scanner",
     "html_url": "https://github.com/google/osv-scanner",
     "language": "Go",
-    "pushed_at": "2026-12-13T20:56:24Z",
-    "stargazers_count": 11769,
+    "pushed_at": "2026-12-14T20:58:30Z",
+    "stargazers_count": 11776,
     "topics": [
       "osv",
       "osv-scanner",
@@ -1929,7 +1929,7 @@
     "html_url": "https://github.com/samugit83/redamon",
     "language": "Python",
     "pushed_at": "2026-12-11T16:17:28Z",
-    "stargazers_count": 3721,
+    "stargazers_count": 3732,
     "topics": [
       "agentic-ai",
       "ai",
@@ -1959,7 +1959,7 @@
     "full_name": "blacklanternsecurity/baddns",
     "html_url": "https://github.com/blacklanternsecurity/baddns",
     "language": "Python",
-    "pushed_at": "2026-12-09T16:25:01Z",
+    "pushed_at": "2026-12-14T18:56:41Z",
     "stargazers_count": 451,
     "topics": []
   },
@@ -1970,7 +1970,7 @@
     "html_url": "https://github.com/fastfire/deepdarkCTI",
     "language": null,
     "pushed_at": "2026-12-12T08:14:19Z",
-    "stargazers_count": 7659,
+    "stargazers_count": 7661,
     "topics": [
       "cti",
       "cyberhunter",
@@ -1985,8 +1985,8 @@
     "full_name": "sickn33/agentic-awesome-skills",
     "html_url": "https://github.com/sickn33/agentic-awesome-skills",
     "language": "Python",
-    "pushed_at": "2026-12-13T21:06:39Z",
-    "stargazers_count": 51453,
+    "pushed_at": "2026-12-14T22:58:14Z",
+    "stargazers_count": 51512,
     "topics": [
       "agent-skills",
       "agentic-skills",
@@ -2027,7 +2027,7 @@
     "html_url": "https://github.com/mukul975/cve-mcp-server",
     "language": "Python",
     "pushed_at": "2026-10-01T07:11:17Z",
-    "stargazers_count": 1815,
+    "stargazers_count": 1818,
     "topics": [
       "cisa-kev",
       "claude-ai",
@@ -2055,8 +2055,8 @@
     "full_name": "google/skills",
     "html_url": "https://github.com/google/skills",
     "language": "Python",
-    "pushed_at": "2026-12-13T19:28:03Z",
-    "stargazers_count": 26045,
+    "pushed_at": "2026-12-14T22:12:20Z",
+    "stargazers_count": 26083,
     "topics": [
       "google",
       "googlecloud",
@@ -2070,7 +2070,7 @@
     "html_url": "https://github.com/openai/skills",
     "language": "Python",
     "pushed_at": "2026-10-28T17:31:41Z",
-    "stargazers_count": 29582,
+    "stargazers_count": 29885,
     "topics": []
   },
   {
@@ -2079,8 +2079,8 @@
     "full_name": "github/awesome-copilot",
     "html_url": "https://github.com/github/awesome-copilot",
     "language": "JavaScript",
-    "pushed_at": "2026-12-12T20:42:40Z",
-    "stargazers_count": 42094,
+    "pushed_at": "2026-12-15T00:05:14Z",
+    "stargazers_count": 42129,
     "topics": [
       "agent-skills",
       "agents",
@@ -2099,7 +2099,7 @@
     "html_url": "https://github.com/addyosmani/agent-skills",
     "language": "JavaScript",
     "pushed_at": "2026-12-03T05:46:19Z",
-    "stargazers_count": 124559,
+    "stargazers_count": 124781,
     "topics": [
       "agent-skills",
       "antigravity",
@@ -2115,8 +2115,8 @@
     "full_name": "cloudflare/security-audit-skill",
     "html_url": "https://github.com/cloudflare/security-audit-skill",
     "language": "JavaScript",
-    "pushed_at": "2026-12-09T20:51:48Z",
-    "stargazers_count": 86944,
+    "pushed_at": "2026-12-15T01:26:13Z",
+    "stargazers_count": 87679,
     "topics": []
   },
   {
@@ -2125,7 +2125,7 @@
     "full_name": "getsentry/skills",
     "html_url": "https://github.com/getsentry/skills",
     "language": "Python",
-    "pushed_at": "2026-12-11T16:19:56Z",
+    "pushed_at": "2026-12-14T15:50:57Z",
     "stargazers_count": 1249,
     "topics": [
       "tag-production"
@@ -2137,8 +2137,8 @@
     "full_name": "elementalsouls/Claude-BugHunter",
     "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
     "language": "Python",
-    "pushed_at": "2026-12-13T04:33:13Z",
-    "stargazers_count": 38114,
+    "pushed_at": "2026-12-14T04:36:07Z",
+    "stargazers_count": 38445,
     "topics": [
       "ai-security",
       "anthropic",
@@ -2164,8 +2164,8 @@
     "full_name": "deepseek-ai/deepseek-harness",
     "html_url": "https://github.com/deepseek-ai/deepseek-harness",
     "language": "TypeScript",
-    "pushed_at": "2026-12-12T11:33:26Z",
-    "stargazers_count": 294454,
+    "pushed_at": "2026-12-14T08:37:38Z",
+    "stargazers_count": 295103,
     "topics": [
       "ai-agents",
       "cordis",
@@ -2189,8 +2189,8 @@
     "full_name": "rohitg00/ai-engineering-from-scratch",
     "html_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
     "language": "Python",
-    "pushed_at": "2026-12-13T21:24:13Z",
-    "stargazers_count": 83178,
+    "pushed_at": "2026-12-14T10:49:28Z",
+    "stargazers_count": 83257,
     "topics": [
       "agents",
       "ai",
@@ -2240,8 +2240,8 @@
     "full_name": "usestrix/strix",
     "html_url": "https://github.com/usestrix/strix",
     "language": "Python",
-    "pushed_at": "2026-12-13T18:08:01Z",
-    "stargazers_count": 80293,
+    "pushed_at": "2026-12-14T23:00:11Z",
+    "stargazers_count": 80468,
     "topics": [
       "agents",
       "ai-hacking",
@@ -2282,7 +2282,7 @@
     "html_url": "https://github.com/KingOfBugbounty/KingOfBugBountyTips",
     "language": "Python",
     "pushed_at": "2026-12-12T01:51:13Z",
-    "stargazers_count": 5612,
+    "stargazers_count": 5611,
     "topics": []
   },
   {
@@ -2291,8 +2291,8 @@
     "full_name": "deepbeepmeep/WanGP",
     "html_url": "https://github.com/deepbeepmeep/WanGP",
     "language": "Python",
-    "pushed_at": "2026-12-13T01:57:43Z",
-    "stargazers_count": 13078,
+    "pushed_at": "2026-12-15T00:43:01Z",
+    "stargazers_count": 13145,
     "topics": [
       "ai",
       "flux",
@@ -2325,8 +2325,8 @@
     "full_name": "openai/codex-security",
     "html_url": "https://github.com/openai/codex-security",
     "language": "TypeScript",
-    "pushed_at": "2026-12-13T16:01:00Z",
-    "stargazers_count": 14711,
+    "pushed_at": "2026-12-15T00:21:40Z",
+    "stargazers_count": 14732,
     "topics": [
       "ai-security",
       "application-security",
@@ -2351,8 +2351,8 @@
     "full_name": "itsfatduck/optimizerDuck",
     "html_url": "https://github.com/itsfatduck/optimizerDuck",
     "language": "C#",
-    "pushed_at": "2026-12-13T13:03:39Z",
-    "stargazers_count": 14273,
+    "pushed_at": "2026-12-14T02:10:01Z",
+    "stargazers_count": 14311,
     "topics": [
       "csharp",
       "debloat",
@@ -2377,7 +2377,7 @@
     "html_url": "https://github.com/c0tton-fluff/caido-mcp-server",
     "language": "Go",
     "pushed_at": "2026-12-09T15:53:22Z",
-    "stargazers_count": 169,
+    "stargazers_count": 170,
     "topics": [
       "caido",
       "claude-code",
@@ -2394,8 +2394,8 @@
     "full_name": "akitaonrails/ai-jail",
     "html_url": "https://github.com/akitaonrails/ai-jail",
     "language": "Rust",
-    "pushed_at": "2026-12-13T10:12:59Z",
-    "stargazers_count": 1569,
+    "pushed_at": "2026-12-14T17:50:40Z",
+    "stargazers_count": 1570,
     "topics": []
   },
   {
@@ -2404,8 +2404,8 @@
     "full_name": "docusealco/docuseal",
     "html_url": "https://github.com/docusealco/docuseal",
     "language": "Ruby",
-    "pushed_at": "2026-12-07T10:46:52Z",
-    "stargazers_count": 19332,
+    "pushed_at": "2026-12-14T09:12:15Z",
+    "stargazers_count": 19341,
     "topics": [
       "document-signing",
       "documents",
@@ -2429,7 +2429,7 @@
     "html_url": "https://github.com/braedonsaunders/codeflow",
     "language": "HTML",
     "pushed_at": "2026-10-20T14:13:03Z",
-    "stargazers_count": 5949,
+    "stargazers_count": 5951,
     "topics": [
       "architecture",
       "browser-based",
@@ -2449,8 +2449,8 @@
     "full_name": "DefectDojo/django-DefectDojo",
     "html_url": "https://github.com/DefectDojo/django-DefectDojo",
     "language": "Python",
-    "pushed_at": "2026-12-13T19:52:53Z",
-    "stargazers_count": 5395,
+    "pushed_at": "2026-12-15T01:07:47Z",
+    "stargazers_count": 5399,
     "topics": [
       "analytics",
       "appsec",
@@ -2475,8 +2475,8 @@
     "full_name": "betterleaks/betterleaks",
     "html_url": "https://github.com/betterleaks/betterleaks",
     "language": "Go",
-    "pushed_at": "2026-12-13T18:03:04Z",
-    "stargazers_count": 3323,
+    "pushed_at": "2026-12-14T22:22:00Z",
+    "stargazers_count": 3332,
     "topics": []
   },
   {
@@ -2486,7 +2486,7 @@
     "html_url": "https://github.com/elder-plinius/T3MP3ST",
     "language": "TypeScript",
     "pushed_at": "2026-09-08T16:37:44Z",
-    "stargazers_count": 7249,
+    "stargazers_count": 7263,
     "topics": [
       "agents",
       "ai",
@@ -2522,8 +2522,8 @@
     "full_name": "semgrep/semgrep",
     "html_url": "https://github.com/semgrep/semgrep",
     "language": "C",
-    "pushed_at": "2026-12-11T00:02:31Z",
-    "stargazers_count": 18327,
+    "pushed_at": "2026-12-15T00:04:04Z",
+    "stargazers_count": 18335,
     "topics": [
       "c",
       "go",
@@ -2546,8 +2546,8 @@
     "full_name": "bridgecrewio/checkov",
     "html_url": "https://github.com/bridgecrewio/checkov",
     "language": "Python",
-    "pushed_at": "2026-12-13T09:46:49Z",
-    "stargazers_count": 9218,
+    "pushed_at": "2026-12-14T20:52:42Z",
+    "stargazers_count": 9224,
     "topics": [
       "aws",
       "aws-security",
@@ -2570,8 +2570,8 @@
     "full_name": "aquasecurity/trivy",
     "html_url": "https://github.com/aquasecurity/trivy",
     "language": "Go",
-    "pushed_at": "2026-12-11T14:46:39Z",
-    "stargazers_count": 40186,
+    "pushed_at": "2026-12-14T14:11:17Z",
+    "stargazers_count": 40224,
     "topics": [
       "containers",
       "devsecops",
@@ -2638,7 +2638,7 @@
     "html_url": "https://github.com/yandex/gixy",
     "language": "Python",
     "pushed_at": "2024-07-28T20:09:31Z",
-    "stargazers_count": 8548,
+    "stargazers_count": 8546,
     "topics": []
   },
   {
@@ -2648,7 +2648,7 @@
     "html_url": "https://github.com/guhcostan/claude-mega-brain",
     "language": "Python",
     "pushed_at": "2026-11-27T17:44:59Z",
-    "stargazers_count": 128,
+    "stargazers_count": 129,
     "topics": [
       "ai-agents",
       "claude-code",
@@ -2666,7 +2666,7 @@
     "html_url": "https://github.com/google-labs-code/design.md",
     "language": "TypeScript",
     "pushed_at": "2026-12-10T15:10:39Z",
-    "stargazers_count": 29970,
+    "stargazers_count": 29996,
     "topics": []
   },
   {
@@ -2701,7 +2701,7 @@
     "full_name": "mondoohq/cnspec",
     "html_url": "https://github.com/mondoohq/cnspec",
     "language": "Go",
-    "pushed_at": "2026-12-13T20:15:15Z",
+    "pushed_at": "2026-12-14T20:08:04Z",
     "stargazers_count": 452,
     "topics": [
       "cloud-native",
@@ -2742,7 +2742,7 @@
     "html_url": "https://github.com/winboat-org/winboat",
     "language": "TypeScript",
     "pushed_at": "2026-10-04T06:40:44Z",
-    "stargazers_count": 23562,
+    "stargazers_count": 23569,
     "topics": [
       "docker",
       "docker-compose",
@@ -2758,7 +2758,7 @@
     "full_name": "filipi86/drogonsec",
     "html_url": "https://github.com/filipi86/drogonsec",
     "language": "Go",
-    "pushed_at": "2026-12-08T14:56:54Z",
+    "pushed_at": "2026-12-14T12:06:18Z",
     "stargazers_count": 225,
     "topics": [
       "ai",
@@ -2786,8 +2786,8 @@
     "full_name": "OWASP/APTS",
     "html_url": "https://github.com/OWASP/APTS",
     "language": "Python",
-    "pushed_at": "2026-12-04T03:05:21Z",
-    "stargazers_count": 726,
+    "pushed_at": "2026-12-14T10:50:41Z",
+    "stargazers_count": 728,
     "topics": []
   },
   {
@@ -2796,8 +2796,8 @@
     "full_name": "affaan-m/ECC",
     "html_url": "https://github.com/affaan-m/ECC",
     "language": "JavaScript",
-    "pushed_at": "2026-12-10T04:25:46Z",
-    "stargazers_count": 322383,
+    "pushed_at": "2026-12-14T19:30:15Z",
+    "stargazers_count": 322957,
     "topics": [
       "ai-agents",
       "anthropic",
@@ -2816,7 +2816,7 @@
     "html_url": "https://github.com/D4Vinci/Scrapling",
     "language": "Python",
     "pushed_at": "2026-12-13T18:50:10Z",
-    "stargazers_count": 109302,
+    "stargazers_count": 109443,
     "topics": [
       "ai",
       "ai-scraping",
@@ -2846,8 +2846,8 @@
     "full_name": "redcanaryco/atomic-red-team",
     "html_url": "https://github.com/redcanaryco/atomic-red-team",
     "language": "C",
-    "pushed_at": "2026-12-07T11:04:49Z",
-    "stargazers_count": 13001,
+    "pushed_at": "2026-12-14T11:16:25Z",
+    "stargazers_count": 13006,
     "topics": [
       "mitre",
       "mitre-attack"
@@ -2870,7 +2870,7 @@
     "html_url": "https://github.com/epi052/feroxbuster",
     "language": "Rust",
     "pushed_at": "2026-12-01T23:24:18Z",
-    "stargazers_count": 8226,
+    "stargazers_count": 8225,
     "topics": [
       "content-discovery",
       "enumeration",
@@ -2888,8 +2888,8 @@
     "full_name": "tw93/Pake",
     "html_url": "https://github.com/tw93/Pake",
     "language": "Rust",
-    "pushed_at": "2026-12-10T12:08:00Z",
-    "stargazers_count": 64428,
+    "pushed_at": "2026-12-14T16:08:31Z",
+    "stargazers_count": 64459,
     "topics": [
       "chatgpt",
       "claude",
@@ -2917,8 +2917,8 @@
     "full_name": "danielmiessler/SecLists",
     "html_url": "https://github.com/danielmiessler/SecLists",
     "language": "PHP",
-    "pushed_at": "2026-12-13T17:10:55Z",
-    "stargazers_count": 75307,
+    "pushed_at": "2026-12-14T11:13:17Z",
+    "stargazers_count": 75329,
     "topics": []
   },
   {
@@ -2952,8 +2952,8 @@
     "full_name": "rohitg00/agentmemory",
     "html_url": "https://github.com/rohitg00/agentmemory",
     "language": "TypeScript",
-    "pushed_at": "2026-12-13T21:34:09Z",
-    "stargazers_count": 30910,
+    "pushed_at": "2026-12-14T23:44:18Z",
+    "stargazers_count": 30929,
     "topics": [
       "agentmemory",
       "agents",
@@ -2981,7 +2981,7 @@
     "html_url": "https://github.com/Z4nzu/hackingtool",
     "language": "Python",
     "pushed_at": "2026-12-08T14:13:33Z",
-    "stargazers_count": 82661,
+    "stargazers_count": 82690,
     "topics": [
       "ai-all-in-one-hackingtool",
       "ai-hacking",
@@ -3009,7 +3009,7 @@
     "html_url": "https://github.com/0x4m4/hexstrike-ai",
     "language": "Python",
     "pushed_at": "2026-08-03T14:33:09Z",
-    "stargazers_count": 14449,
+    "stargazers_count": 14484,
     "topics": [
       "0x4m4",
       "ai",
@@ -3039,8 +3039,8 @@
     "full_name": "floci-io/floci",
     "html_url": "https://github.com/floci-io/floci",
     "language": "Java",
-    "pushed_at": "2026-12-13T21:36:52Z",
-    "stargazers_count": 32511,
+    "pushed_at": "2026-12-15T01:43:12Z",
+    "stargazers_count": 32533,
     "topics": [
       "aws",
       "aws-emulation",
@@ -3071,7 +3071,7 @@
     "html_url": "https://github.com/KeygraphHQ/shannon",
     "language": "TypeScript",
     "pushed_at": "2026-12-02T09:11:25Z",
-    "stargazers_count": 53333,
+    "stargazers_count": 54094,
     "topics": [
       "ai-penetration-testing",
       "ai-security",
@@ -3102,7 +3102,7 @@
     "html_url": "https://github.com/0xSteph/pentest-ai-agents",
     "language": "Shell",
     "pushed_at": "2026-10-06T13:13:01Z",
-    "stargazers_count": 2547,
+    "stargazers_count": 2545,
     "topics": [
       "ai-agents",
       "ai-security",
@@ -3131,7 +3131,7 @@
     "html_url": "https://github.com/public-apis/public-apis",
     "language": "Python",
     "pushed_at": "2026-12-13T19:53:29Z",
-    "stargazers_count": 504659,
+    "stargazers_count": 504865,
     "topics": [
       "api",
       "apis",
@@ -3174,7 +3174,7 @@
     "html_url": "https://github.com/sooryathejas/METATRON",
     "language": "Python",
     "pushed_at": "2026-04-11T07:16:57Z",
-    "stargazers_count": 4359,
+    "stargazers_count": 4358,
     "topics": []
   },
   {
@@ -3216,7 +3216,7 @@
     "html_url": "https://github.com/elceef/dnstwist",
     "language": "Python",
     "pushed_at": "2025-04-15T18:41:47Z",
-    "stargazers_count": 5813,
+    "stargazers_count": 5811,
     "topics": [
       "dns",
       "domains",
@@ -3239,7 +3239,7 @@
     "html_url": "https://github.com/ChrisTitusTech/winutil",
     "language": "PowerShell",
     "pushed_at": "2026-12-13T20:06:59Z",
-    "stargazers_count": 67697,
+    "stargazers_count": 67775,
     "topics": []
   },
   {
@@ -3277,8 +3277,8 @@
     "full_name": "stamparm/maltrail",
     "html_url": "https://github.com/stamparm/maltrail",
     "language": "Python",
-    "pushed_at": "2026-12-13T01:50:40Z",
-    "stargazers_count": 8689,
+    "pushed_at": "2026-12-14T15:44:54Z",
+    "stargazers_count": 8690,
     "topics": [
       "attack-detection",
       "intrusion-detection",
