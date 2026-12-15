@@ -67,7 +67,9 @@
         "IgorSasovets/devsecops-with-claude",
         "openai/codex-security",
         "uphiago/recon-skills",
-        "0xSteph/pentest-ai-agents"
+        "0xSteph/pentest-ai-agents",
+        "trailofbits/skills",
+        "andypitcher/ponytail-sec"
       ]
     },
     {
@@ -105,7 +107,8 @@
         "GoogleChrome/modern-web-guidance",
         "deepseek-ai/deepseek-harness",
         "alibaba/open-code-review",
-        "tt-a1i/archify"
+        "tt-a1i/archify",
+        "trailofbits/claude-code-config"
       ]
     },
     {
@@ -122,7 +125,7 @@
         "rohitg00/agentmemory",
         "guhcostan/claude-mega-brain",
         "Graphify-Labs/graphify",
-        "Egonex-AI/Understand-Anything",
+        "KnowifyLab/Understand-Anything",
         "repowise-dev/repowise",
         "braedonsaunders/codeflow",
         "Memento-Teams/Memento"
@@ -200,7 +203,8 @@
         "owasp-noir/noir",
         "mondoohq/cnspec",
         "yandex/gixy",
-        "OWASP/www-project-api-security-testing-framework"
+        "OWASP/www-project-api-security-testing-framework",
+        "trailofbits/semgrep-rules"
       ]
     },
     {
@@ -268,7 +272,8 @@
         "lunalully/redvault",
         "Samuel-Ziger/RedTeam-Essentials",
         "hegdepavankumar/Cisco-Images-for-GNS3-and-EVE-NG",
-        "hackerspider1/hexbrainai.com"
+        "hackerspider1/hexbrainai.com",
+        "trailofbits/publications"
       ]
     },
     {

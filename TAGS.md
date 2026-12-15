@@ -2,9 +2,9 @@
 
 Tags are derived from `tag_rules` in categories.json.
 
-- [`ai`](#ai) (98)
-- [`blue-team`](#blue-team) (20)
-- [`claude-code`](#claude-code) (36)
+- [`ai`](#ai) (100)
+- [`blue-team`](#blue-team) (21)
+- [`claude-code`](#claude-code) (37)
 - [`cloud`](#cloud) (16)
 - [`mcp`](#mcp) (27)
 - [`pt-br`](#pt-br) (3)
@@ -20,7 +20,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills): Production-grade engineering skills for AI coding agents.
 - [affaan-m/ECC](https://github.com/affaan-m/ECC): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [agent-substrate/substrate](https://github.com/agent-substrate/substrate): Agent Substrate: the core system
-- [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo): Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness \(Lighthouse Agentic Browsing, WebMCP, llms.txt\), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.
+- [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo): Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness \(Lighthouse Agentic Browsing, WebMCP, llms.txt\), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.
 - [akitaonrails/ai-jail](https://github.com/akitaonrails/ai-jail): Multi-OS sandbox to run AI agents with better constraints \(it is not 100% secure, but enough\)
 - [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory): Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review): Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset \(NPE, thread-safety, XSS, SQL injection\), OpenAI &amp; Anthropic compatible.
@@ -41,7 +41,6 @@ Tags are derived from `tag_rules` in categories.json.
 - [deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP): A fast AI Video Generator for the GPU Poor. Supports Minimax H3, LTX-2.3/2.5, Wan 2.1/2.2, Qwen Image 1/2, Krea 2, Hunyuan Video, LTX Video and Flux.
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness): DeepSeek Harness: Everything is a Plugin.
 - [DShamzaj/wazuh-shadow-ai-detection](https://github.com/DShamzaj/wazuh-shadow-ai-detection): This repository holds the integration script with all required objects needed to detect unaurthorized use of ai with wazuh
-- [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 - [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S): LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE\! - AI SYSTEMS TRANSPARENCY FOR ALL\! 👐
 - [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST): autonomous red teaming platform; multi-agent offensive-security meta-harness
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
@@ -64,6 +63,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [JvM-0x676363/AgentShield](https://github.com/JvM-0x676363/AgentShield): Security baselines and deployment tooling for AI coding agents across Windows, Linux, macOS, and WSL.
 - [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon): Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
 - [knowbe4/frieren-dast-ai](https://github.com/knowbe4/frieren-dast-ai): AI-driven Dynamic Application Security Testing tool for security engineers. Combines an HTTPS MITM proxy with a multi-agent scanner and a real-time web dashboard. Route any browser or tool through the proxy — findings appear automatically.
+- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything): Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill): Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 - [M507/AI-SOC-Agent](https://github.com/M507/AI-SOC-Agent): Blackhat 2025 presentation and codebase: AI SOC agent &amp; MCP server for automated security investigation, alert triage, and incident response. Integrates with ELK, IRIS, and other platforms.
 - [Mah3Sec/ForgeGuardian](https://github.com/Mah3Sec/ForgeGuardian): Local-first, AI-native Software Supply Chain Security Platform
@@ -97,6 +97,8 @@ Tags are derived from `tag_rules` in categories.json.
 - [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC): Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.
 - [Stanford-Trinity/ARTEMIS](https://github.com/Stanford-Trinity/ARTEMIS)
 - [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections): Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.
+- [trailofbits/claude-code-config](https://github.com/trailofbits/claude-code-config): Opinionated defaults, documentation, and workflows for Claude Code at Trail of Bits
+- [trailofbits/skills](https://github.com/trailofbits/skills): Trail of Bits skills for security research, vulnerability detection, and audit workflows
 - [tt-a1i/archify](https://github.com/tt-a1i/archify): Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 - [tw93/Pake](https://github.com/tw93/Pake): Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
 - [uber/ADR](https://github.com/uber/ADR): ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber.
@@ -130,6 +132,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [stamparm/maltrail](https://github.com/stamparm/maltrail): Malicious traffic detection system
 - [TheCyberDefenseGuy/active-directory-attack-and-defense](https://github.com/TheCyberDefenseGuy/active-directory-attack-and-defense): A technical reference on Active Directory attack techniques, detection and defense.
 - [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections): Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.
+- [trailofbits/skills](https://github.com/trailofbits/skills): Trail of Bits skills for security research, vulnerability detection, and audit workflows
 - [uber/ADR](https://github.com/uber/ADR): ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber.
 - [Vigil-SOC/vigil](https://github.com/Vigil-SOC/vigil): Open-source agentic AI SOC with a human on the loop. Agents triage, investigate and hunt over MCP; an autonomous SOC daemon works new findings, and outside action waits for a person. Each run writes an append-only ledger, and later runs recall its verdicts: a System of Learning. Markdown workflows, Apache 2.0, your own LLM, optional LogLM.
 - [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool): ALL IN ONE Hacking Tool For Hackers
@@ -140,14 +143,13 @@ Tags are derived from `tag_rules` in categories.json.
 - [0xSteph/pentest-ai-agents](https://github.com/0xSteph/pentest-ai-agents): Turn Claude Code into your offensive security research assistant. Specialized AI subagents for authorized penetration testing plan engagements, analyze recon, research exploits, build detections, audit STIGs, and write reports.
 - [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills): Production-grade engineering skills for AI coding agents.
 - [affaan-m/ECC](https://github.com/affaan-m/ECC): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo): Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness \(Lighthouse Agentic Browsing, WebMCP, llms.txt\), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.
+- [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo): Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness \(Lighthouse Agentic Browsing, WebMCP, llms.txt\), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.
 - [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec): Security review for AI coding agents \(Claude Code, Cursor, Codex, Gemini, Copilot\). The smallest change that ruins an attacker's day.
 - [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review): An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.
 - [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI): Open-source autonomous AI pentester \(the open-source XBOW alternative\). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
 - [blader/napkin](https://github.com/blader/napkin): A Claude Code skill that gives the agent persistent memory of its mistakes via a per-repo markdown scratchpad.
 - [c0tton-fluff/caido-mcp-server](https://github.com/c0tton-fluff/caido-mcp-server): MCP server for Caido proxy integration. Enables AI assistants like Claude Code to browse, analyse, and interact with HTTP traffic.
 - [codeaashu/free-claude-code](https://github.com/codeaashu/free-claude-code): Use claude-code for free in the terminal, VSCode extension or via discord like openclaw
-- [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything): Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 - [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S): LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE\! - AI SYSTEMS TRANSPARENCY FOR ALL\! 👐
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 - [emilkowalski/skills](https://github.com/emilkowalski/skills): Skills for Designers and Engineers.
@@ -157,6 +159,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom): Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
 - [IgorSasovets/devsecops-with-claude](https://github.com/IgorSasovets/devsecops-with-claude): This repository contains SKILLs, commands and other stuff to automate and empower your DevSecOps processes with the help of Claude
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman): why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
+- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything): Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill): Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 - [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp): 160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early warning, migration and border flows, cyber, climate, news and more. Dated observation history, 29 research prompts, cited briefs, geofences, SSE dashboard. MIT, no paid API keys.
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop): Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
@@ -168,6 +171,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red): claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 - [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC): Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.
+- [trailofbits/claude-code-config](https://github.com/trailofbits/claude-code-config): Opinionated defaults, documentation, and workflows for Claude Code at Trail of Bits
 - [tt-a1i/archify](https://github.com/tt-a1i/archify): Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 - [tw93/Pake](https://github.com/tw93/Pake): Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
 - [uber/ADR](https://github.com/uber/ADR): ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber.
