@@ -2,11 +2,11 @@
 
 Tags are derived from `tag_rules` in categories.json.
 
-- [`ai`](#ai) (100)
-- [`blue-team`](#blue-team) (21)
-- [`claude-code`](#claude-code) (37)
+- [`ai`](#ai) (101)
+- [`blue-team`](#blue-team) (22)
+- [`claude-code`](#claude-code) (38)
 - [`cloud`](#cloud) (16)
-- [`mcp`](#mcp) (27)
+- [`mcp`](#mcp) (28)
 - [`pt-br`](#pt-br) (3)
 - [`red-team`](#red-team) (33)
 
@@ -31,6 +31,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws): Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX): ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub): A secure low code deception runtime framework, leveraging AI for system virtualization.
+- [beenuar/AiSOC](https://github.com/beenuar/AiSOC): Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.
 - [blader/napkin](https://github.com/blader/napkin): A Claude Code skill that gives the agent persistent memory of its mistakes via a per-repo markdown scratchpad.
 - [c0tton-fluff/caido-mcp-server](https://github.com/c0tton-fluff/caido-mcp-server): MCP server for Caido proxy integration. Enables AI assistants like Claude Code to browse, analyse, and interact with HTTP traffic.
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill): A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
@@ -43,7 +44,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [DShamzaj/wazuh-shadow-ai-detection](https://github.com/DShamzaj/wazuh-shadow-ai-detection): This repository holds the integration script with all required objects needed to detect unaurthorized use of ai with wazuh
 - [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S): LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE\! - AI SYSTEMS TRANSPARENCY FOR ALL\! 👐
 - [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST): autonomous red teaming platform; multi-agent offensive-security meta-harness
-- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 - [emilkowalski/skills](https://github.com/emilkowalski/skills): Skills for Designers and Engineers.
 - [filipi86/drogonsec](https://github.com/filipi86/drogonsec): High-performance open-source security scanner combining SAST, SCA, Secret Detection, and IaC analysis, built for developers and CI/CD pipelines, using AI for recommendation\!
 - [getsentry/skills](https://github.com/getsentry/skills): Agent Skills used by the Sentry team for development.
@@ -116,6 +117,7 @@ Tags are derived from `tag_rules` in categories.json.
 ## blue-team
 
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy): Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+- [beenuar/AiSOC](https://github.com/beenuar/AiSOC): Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.
 - [BoaThor/CVE-Resources](https://github.com/BoaThor/CVE-Resources): CVE triage from public sources \(EUVD, NVD, CISA KEV, CIRCL, OSV, EPSS\) – SBOM-based matching, workbench with triage deadlines. PowerShell + cross-platform GUI.
 - [cc1a2b/JShunter](https://github.com/cc1a2b/JShunter): jshunter is a command-line tool designed for analyzing JavaScript files and extracting endpoints. This tool specializes in identifying sensitive data, such as API endpoints and potential security vulnerabilities, making it an essential resource for and bug bounty hunters and security researchers.
 - [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend): Agentic ASPM, the open source Snyk alternative. A full security audit in one command
@@ -147,11 +149,12 @@ Tags are derived from `tag_rules` in categories.json.
 - [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec): Security review for AI coding agents \(Claude Code, Cursor, Codex, Gemini, Copilot\). The smallest change that ruins an attacker's day.
 - [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review): An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.
 - [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI): Open-source autonomous AI pentester \(the open-source XBOW alternative\). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
+- [beenuar/AiSOC](https://github.com/beenuar/AiSOC): Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.
 - [blader/napkin](https://github.com/blader/napkin): A Claude Code skill that gives the agent persistent memory of its mistakes via a per-repo markdown scratchpad.
 - [c0tton-fluff/caido-mcp-server](https://github.com/c0tton-fluff/caido-mcp-server): MCP server for Caido proxy integration. Enables AI assistants like Claude Code to browse, analyse, and interact with HTTP traffic.
 - [codeaashu/free-claude-code](https://github.com/codeaashu/free-claude-code): Use claude-code for free in the terminal, VSCode extension or via discord like openclaw
 - [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S): LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE\! - AI SYSTEMS TRANSPARENCY FOR ALL\! 👐
-- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 - [emilkowalski/skills](https://github.com/emilkowalski/skills): Skills for Designers and Engineers.
 - [gogoymh/auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp): NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed.
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify): Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
@@ -204,6 +207,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws): Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX): ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - [beelzebub-labs/beelzebub](https://github.com/beelzebub-labs/beelzebub): A secure low code deception runtime framework, leveraging AI for system virtualization.
+- [beenuar/AiSOC](https://github.com/beenuar/AiSOC): Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.
 - [c0tton-fluff/caido-mcp-server](https://github.com/c0tton-fluff/caido-mcp-server): MCP server for Caido proxy integration. Enables AI assistants like Claude Code to browse, analyse, and interact with HTTP traffic.
 - [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend): Agentic ASPM, the open source Snyk alternative. A full security audit in one command
 - [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling): 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl\! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling\_dev
@@ -243,7 +247,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [cc1a2b/JShunter](https://github.com/cc1a2b/JShunter): jshunter is a command-line tool designed for analyzing JavaScript files and extracting endpoints. This tool specializes in identifying sensitive data, such as API endpoints and potential security vulnerabilities, making it an essential resource for and bug bounty hunters and security researchers.
 - [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S): LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE\! - AI SYSTEMS TRANSPARENCY FOR ALL\! 👐
 - [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST): autonomous red teaming platform; multi-agent offensive-security meta-harness
-- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 - [epi052/feroxbuster](https://github.com/epi052/feroxbuster): A fast, simple, recursive content discovery tool written in Rust.
 - [hahwul/jwt-hack](https://github.com/hahwul/jwt-hack): JSON Web Token Hack Toolkit
 - [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon): Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
