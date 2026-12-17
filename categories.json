@@ -159,7 +159,8 @@
         "redcanaryco/atomic-red-team",
         "stamparm/maltrail",
         "owasp-modsecurity/ModSecurity",
-        "open-policy-agent/opa"
+        "open-policy-agent/opa",
+        "beenuar/AiSOC"
       ]
     },
     {
@@ -172,7 +173,8 @@
         "BoaThor/CVE-Resources",
         "OWASP/www-project-threatatlas",
         "elceef/dnstwist",
-        "Mah3Sec/ForgeGuardian"
+        "Mah3Sec/ForgeGuardian",
+        "apurvsinghgautam/robin"
       ]
     },
     {
