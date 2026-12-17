@@ -9,6 +9,8 @@ import json
 import re
 import subprocess
 import sys
+
+import svg_cards
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -16,6 +18,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data" / "stars.json"
 HISTORY = ROOT / "data" / "history.json"
+ASSETS = ROOT / "assets"
+DESC_MAX = 140
 GITHUB_USER = "JvM-0x676363"
 JQ = ("[.[] | {full_name, description, language, topics, stargazers_count, html_url, archived, pushed_at}]")
 GROWTH_WINDOW_DAYS = 7
@@ -93,10 +97,15 @@ def activity(repo: dict, now: datetime) -> str:
         ago = f"{days // 30}mo ago"
     else:
         ago = f"{days // 365}y ago"
-    return f"{dot} {ago}"
+    return f"{dot}&nbsp;{ago}".replace(" ", "&nbsp;")
 
 
 MD_SPECIAL = re.compile(r"([\\`*_\[\]()#!|~])")
+
+
+def clip_text(s: str, n: int) -> str:
+    s = re.sub(r"\s+", " ", s or "").strip()
+    return s if len(s) <= n else s[: n - 1].rstrip() + "…"
 
 
 def md_escape(text: str) -> str:
@@ -180,51 +189,56 @@ def main() -> int:
                          unsorted))
 
     trending = sorted((r for r in stars if (delta(r) or 0) > 0), key=delta, reverse=True)[:TRENDING_COUNT]
+    filled = [(cat, repos) for cat, repos in sections if repos]
+    active = sum(1 for r in stars if not r.get("archived") and r.get("pushed_at")
+                 and (now - datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00"))).days <= 30)
+
+    ASSETS.mkdir(exist_ok=True)
+    (ASSETS / "header.svg").write_text(
+        svg_cards.header(len(stars), len(filled), active, today), encoding="utf-8")
+    if trending:
+        (ASSETS / "trending.svg").write_text(svg_cards.trending(
+            [(r["full_name"], growth_str(delta(r)), compact(r["stargazers_count"]), r.get("language") or "—")
+             for r in trending], base_day), encoding="utf-8")
+    else:
+        (ASSETS / "trending.svg").unlink(missing_ok=True)
 
     lines = [
-        "# ⭐ Nice to Know",
+        f'<img src="assets/header.svg" width="100%" alt="nice-to-know: {len(stars)} repositories '
+        f'in {len(filled)} categories">',
         "",
-        f"Repositories I starred on GitHub, organized by topic. "
-        f"**{len(stars)} repositories** in **{sum(1 for _, r in sections if r)} categories**.",
-        "",
-        f"Updated automatically every day (last run {today}) · tag index in [TAGS.md](TAGS.md)",
-        "",
-        "> This is a personal list. It does not accept issues or pull requests.",
-        "",
-        "**Activity** is the last push: 🟢 within 30 days · 🟡 within 6 months · 🔴 older.",
-        "",
-        "## Contents",
+        "> [!NOTE]",
+        "> My GitHub stars, sorted by topic and refreshed every day. "
+        "This is a personal list: it does not accept issues or pull requests.",
         "",
     ]
     if trending:
-        lines.append(f"- [🔥 Trending](#-trending)")
-    for cat, repos in sections:
-        if repos:
-            lines.append(f"- [{cat['title']}](#{anchor(cat['title'])}) ({len(repos)})")
-    lines.append("")
+        links = " · ".join(f"[{r['full_name'].split('/')[1]}]({safe_url(r)})" for r in trending)
+        lines += ['<img src="assets/trending.svg" width="100%" alt="Fastest-growing starred repositories">',
+                  "", f"<sub>Trending links: {links}</sub>", ""]
 
-    if trending:
-        lines += ["## 🔥 Trending", "", f"_Fastest-growing starred repositories since {base_day}._", "",
-                  "| Repository | Growth | Stars | Language |", "|---|---:|---:|---|"]
-        for repo in trending:
-            lines.append(f"| [{repo['full_name']}]({safe_url(repo)}) | {growth_str(delta(repo))} | "
-                         f"{compact(repo['stargazers_count'])} | {repo.get('language') or '—'} |")
-        lines += ["", "[↑ back to contents](#contents)", ""]
+    lines += ["## Contents", "", "<table>"]
+    per_row = 3
+    for i in range(0, len(filled), per_row):
+        cells = "".join(
+            f'<td><a href="#{anchor(cat["title"])}">{cat["title"]}</a> <sub>{len(repos)}</sub></td>'
+            for cat, repos in filled[i:i + per_row])
+        lines.append(f"<tr>{cells}</tr>")
+    lines += ["</table>", "",
+              "<sub>Activity is the last push: 🟢 within 30 days · 🟡 within 6 months · 🔴 older · "
+              "tags in [TAGS.md](TAGS.md)</sub>", ""]
 
-    for cat, repos in sections:
-        if not repos:
-            continue
+    for cat, repos in filled:
         lines += [f"## {cat['title']}", "", f"_{cat['description']}_", "",
-                  "| Repository | Description | Language | Stars | Activity | Tags |",
-                  "|---|---|---|---:|---|---|"]
+                  "| Repository | Stars | Activity |", "|---|---:|---|"]
         for repo in repos:
-            tags = compute_tags(repo, rules)
-            for t in tags:
-                tag_index[t].append(repo)
+            for tag in compute_tags(repo, rules):
+                tag_index[tag].append(repo)
+            desc = md_escape(clip_text(repo.get("description") or "", DESC_MAX))
+            meta = " · ".join(x for x in (desc, repo.get("language") or "") if x)
             lines.append(
-                f"| [{repo['full_name']}]({safe_url(repo)}) | {md_escape(repo.get('description') or '—')} | "
-                f"{repo.get('language') or '—'} | {compact(repo['stargazers_count'])} | "
-                f"{activity(repo, now)} | {' '.join(f'`{t}`' for t in tags)} |")
+                f"| **[{repo['full_name']}]({safe_url(repo)})**" + (f"<br><sub>{meta}</sub>" if meta else "")
+                + f" | {compact(repo['stargazers_count'])} | {activity(repo, now)} |")
         lines += ["", "[↑ back to contents](#contents)", ""]
 
     (ROOT / "README.md").write_text("\n".join(lines), encoding="utf-8")

@@ -34,7 +34,7 @@ jobs:
 
       - name: Commit changes
         run: |
-          git add README.md TAGS.md data/
+          git add README.md TAGS.md data/ assets/
           if git diff --cached --quiet; then
             echo "No changes"
             exit 0
