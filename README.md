@@ -73,7 +73,7 @@ _Sandboxes, guardrails, benchmarks and controls for AI agents in production._
 |---|---:|---|
 | **[agent-substrate/substrate](https://github.com/agent-substrate/substrate)**<br><sub>Agent Substrate: the core system · Go</sub> | 9.1k | 🟢&nbsp;today |
 | **[ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections)**<br><sub>Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, H… · Python</sub> | 2.3k | 🟢&nbsp;2d&nbsp;ago |
-| **[uber/ADR](https://github.com/uber/ADR)**<br><sub>ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber. · Python</sub> | 2.2k | 🟢&nbsp;4d&nbsp;ago |
+| **[uber/ADR](https://github.com/uber/ADR)**<br><sub>ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber. · Python</sub> | 2.2k | 🟢&nbsp;5d&nbsp;ago |
 | **[akitaonrails/ai-jail](https://github.com/akitaonrails/ai-jail)**<br><sub>Multi-OS sandbox to run AI agents with better constraints \(it is not 100% secure, but enough\) · Rust</sub> | 1.6k | 🟢&nbsp;today |
 | **[NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot)**<br><sub>Honeypots that hack the hacking agent back · Python</sub> | 1.6k | 🟢&nbsp;16d&nbsp;ago |
 | **[shashvik/laya-security-guardrail](https://github.com/shashvik/laya-security-guardrail)**<br><sub>Python</sub> | 15 | 🟡&nbsp;2mo&nbsp;ago |
