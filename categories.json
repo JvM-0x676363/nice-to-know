@@ -36,7 +36,8 @@
         "elder-plinius/CL4R1T4S",
         "Mobius-Dev/mobius-llm-adversity",
         "imouiche/mitre-atlas-mcp-server",
-        "bguiz/evals-with-deepeval-tute"
+        "bguiz/evals-with-deepeval-tute",
+        "OWASP/AISVS"
       ]
     },
     {
@@ -85,7 +86,8 @@
         "MorDavid/BloodHound-MCP-AI",
         "addcontent/nuclei-mcp",
         "gogoymh/auto-ontology-mcp",
-        "aws/agent-toolkit-for-aws"
+        "aws/agent-toolkit-for-aws",
+        "OWASP/legacy2mcp"
       ]
     },
     {
@@ -206,7 +208,9 @@
         "mondoohq/cnspec",
         "yandex/gixy",
         "OWASP/www-project-api-security-testing-framework",
-        "trailofbits/semgrep-rules"
+        "trailofbits/semgrep-rules",
+        "OWASP/Go-SCP",
+        "OWASP/wstg"
       ]
     },
     {
