@@ -9,6 +9,7 @@ on:
     paths:
       - categories.json
       - generate.py
+      - svg_cards.py
 
 permissions: {}
 
