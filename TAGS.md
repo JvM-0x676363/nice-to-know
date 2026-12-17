@@ -2,7 +2,7 @@
 
 Tags are derived from `tag_rules` in categories.json.
 
-- [`ai`](#ai) (101)
+- [`ai`](#ai) (102)
 - [`blue-team`](#blue-team) (22)
 - [`claude-code`](#claude-code) (38)
 - [`cloud`](#cloud) (16)
@@ -27,6 +27,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [andypitcher/ponytail-sec](https://github.com/andypitcher/ponytail-sec): Security review for AI coding agents \(Claude Code, Cursor, Codex, Gemini, Copilot\). The smallest change that ruins an attacker's day.
 - [anomalyco/opencode](https://github.com/anomalyco/opencode): The open source coding agent.
 - [anthropics/claude-code-security-review](https://github.com/anthropics/claude-code-security-review): An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.
+- [apurvsinghgautam/robin](https://github.com/apurvsinghgautam/robin): AI-Powered Dark Web OSINT Tool
 - [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI): Open-source autonomous AI pentester \(the open-source XBOW alternative\). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
 - [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws): Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX): ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
