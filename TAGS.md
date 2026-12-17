@@ -2,13 +2,13 @@
 
 Tags are derived from `tag_rules` in categories.json.
 
-- [`ai`](#ai) (102)
+- [`ai`](#ai) (104)
 - [`blue-team`](#blue-team) (22)
-- [`claude-code`](#claude-code) (38)
+- [`claude-code`](#claude-code) (39)
 - [`cloud`](#cloud) (16)
-- [`mcp`](#mcp) (28)
+- [`mcp`](#mcp) (29)
 - [`pt-br`](#pt-br) (3)
-- [`red-team`](#red-team) (33)
+- [`red-team`](#red-team) (34)
 
 ## ai
 
@@ -85,7 +85,9 @@ Tags are derived from `tag_rules` in categories.json.
 - [open-policy-agent/opa](https://github.com/open-policy-agent/opa): Open Policy Agent \(OPA\) is an open source, general-purpose policy engine.
 - [openai/codex-security](https://github.com/openai/codex-security): OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security
 - [openai/skills](https://github.com/openai/skills): Skills Catalog for Codex
+- [OWASP/AISVS](https://github.com/OWASP/AISVS): The AI Security Verification Standard \(AISVS\) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.
 - [OWASP/Basileak](https://github.com/OWASP/Basileak): Intentionally vulnerable LLM
+- [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp): OWASP legacy2mcp: understand any Python or JS/TS codebase, label every business flow by risk, and turn the flows you approve into a safe, audit-logged MCP server.
 - [OWASP/OWASP-Agentic-AI-Goat](https://github.com/OWASP/OWASP-Agentic-AI-Goat)
 - [Pigyon/tanuki](https://github.com/Pigyon/tanuki): Proxy for AI security testing. keeping real target data out of LLM'S API logs.
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise): Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
@@ -168,6 +170,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp): 160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early warning, migration and border flows, cyber, climate, news and more. Dated observation history, 29 research prompts, cited briefs, geofences, SSE dashboard. MIT, no paid API keys.
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop): Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
 - [mukul975/cve-mcp-server](https://github.com/mukul975/cve-mcp-server): Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&amp;CK, Shodan, VirusTotal, and more.
+- [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp): OWASP legacy2mcp: understand any Python or JS/TS codebase, label every business flow by risk, and turn the flows you approve into a safe, audit-logged MCP server.
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise): Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
 - [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory): \#1 Persistent memory for AI coding agents based on real-world benchmarks
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk): CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
@@ -221,6 +224,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp): 160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early warning, migration and border flows, cyber, climate, news and more. Dated observation history, 29 research prompts, cited briefs, geofences, SSE dashboard. MIT, no paid API keys.
 - [MorDavid/BloodHound-MCP-AI](https://github.com/MorDavid/BloodHound-MCP-AI): BloodHound-MCP-AI is integration that connects BloodHound with AI through Model Context Protocol, allowing security professionals to analyze Active Directory attack paths using natural language instead of complex Cypher queries.
 - [mukul975/cve-mcp-server](https://github.com/mukul975/cve-mcp-server): Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&amp;CK, Shodan, VirusTotal, and more.
+- [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp): OWASP legacy2mcp: understand any Python or JS/TS codebase, label every business flow by risk, and turn the flows you approve into a safe, audit-logged MCP server.
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise): Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): Learn AI Engineering\! Learn it. Build it. Ship it for others.
 - [samugit83/redamon](https://github.com/samugit83/redamon): Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.
@@ -260,6 +264,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot): Honeypots that hack the hacking agent back
 - [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD): game of active directory
 - [OWASP/APTS](https://github.com/OWASP/APTS): OWASP Autonomous Penetration Testing Standard
+- [OWASP/wstg](https://github.com/OWASP/wstg): The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.
 - [redcanaryco/atomic-red-team](https://github.com/redcanaryco/atomic-red-team): Small and highly portable detection tests based on MITRE's ATT&amp;CK.
 - [Samuel-Ziger/RedTeam-Essentials](https://github.com/Samuel-Ziger/RedTeam-Essentials): RedTeam Essentials é um repositório educacional completo e estruturado sobre segurança ofensiva, Red Team e pentesting ético. Desenvolvido com foco em aprendizado progressivo, o projeto oferece uma trilha de estudos organizada em 4 níveis \(do iniciante ao profissional\), cobrindo desde fundamentos de reconhecimento até operações Red Team completas.
 - [samugit83/redamon](https://github.com/samugit83/redamon): Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.
