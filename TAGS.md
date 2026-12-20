@@ -2,13 +2,13 @@
 
 Tags are derived from `tag_rules` in categories.json.
 
-- [`ai`](#ai) (104)
+- [`ai`](#ai) (105)
 - [`blue-team`](#blue-team) (22)
-- [`claude-code`](#claude-code) (39)
+- [`claude-code`](#claude-code) (40)
 - [`cloud`](#cloud) (16)
 - [`mcp`](#mcp) (29)
 - [`pt-br`](#pt-br) (3)
-- [`red-team`](#red-team) (34)
+- [`red-team`](#red-team) (35)
 
 ## ai
 
@@ -43,6 +43,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [deepbeepmeep/WanGP](https://github.com/deepbeepmeep/WanGP): A fast AI Video Generator for the GPU Poor. Supports Minimax H3, LTX-2.3/2.5, Wan 2.1/2.2, Qwen Image 1/2, Krea 2, Hunyuan Video, LTX Video and Flux.
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness): DeepSeek Harness: Everything is a Plugin.
 - [DShamzaj/wazuh-shadow-ai-detection](https://github.com/DShamzaj/wazuh-shadow-ai-detection): This repository holds the integration script with all required objects needed to detect unaurthorized use of ai with wazuh
+- [DsokeyyV/web-vuln-skills](https://github.com/DsokeyyV/web-vuln-skills): Complete web exploitation reference: 21 vulnerability classes, exploit chains, WAF/filter bypass, payloads, checklists, and AI-agent skill files - zero to advanced, for authorized testing only.
 - [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S): LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE\! - AI SYSTEMS TRANSPARENCY FOR ALL\! 👐
 - [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST): autonomous red teaming platform; multi-agent offensive-security meta-harness
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
@@ -156,6 +157,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [blader/napkin](https://github.com/blader/napkin): A Claude Code skill that gives the agent persistent memory of its mistakes via a per-repo markdown scratchpad.
 - [c0tton-fluff/caido-mcp-server](https://github.com/c0tton-fluff/caido-mcp-server): MCP server for Caido proxy integration. Enables AI assistants like Claude Code to browse, analyse, and interact with HTTP traffic.
 - [codeaashu/free-claude-code](https://github.com/codeaashu/free-claude-code): Use claude-code for free in the terminal, VSCode extension or via discord like openclaw
+- [DsokeyyV/web-vuln-skills](https://github.com/DsokeyyV/web-vuln-skills): Complete web exploitation reference: 21 vulnerability classes, exploit chains, WAF/filter bypass, payloads, checklists, and AI-agent skill files - zero to advanced, for authorized testing only.
 - [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S): LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE\! - AI SYSTEMS TRANSPARENCY FOR ALL\! 👐
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 - [emilkowalski/skills](https://github.com/emilkowalski/skills): Skills for Designers and Engineers.
@@ -250,6 +252,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX): ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - [c0tton-fluff/caido-mcp-server](https://github.com/c0tton-fluff/caido-mcp-server): MCP server for Caido proxy integration. Enables AI assistants like Claude Code to browse, analyse, and interact with HTTP traffic.
 - [cc1a2b/JShunter](https://github.com/cc1a2b/JShunter): jshunter is a command-line tool designed for analyzing JavaScript files and extracting endpoints. This tool specializes in identifying sensitive data, such as API endpoints and potential security vulnerabilities, making it an essential resource for and bug bounty hunters and security researchers.
+- [DsokeyyV/web-vuln-skills](https://github.com/DsokeyyV/web-vuln-skills): Complete web exploitation reference: 21 vulnerability classes, exploit chains, WAF/filter bypass, payloads, checklists, and AI-agent skill files - zero to advanced, for authorized testing only.
 - [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S): LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE\! - AI SYSTEMS TRANSPARENCY FOR ALL\! 👐
 - [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST): autonomous red teaming platform; multi-agent offensive-security meta-harness
 - [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter): A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
