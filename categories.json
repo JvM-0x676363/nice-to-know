@@ -18,7 +18,8 @@
         "KeygraphHQ/shannon",
         "sooryathejas/METATRON",
         "OWASP/APTS",
-        "Pigyon/tanuki"
+        "Pigyon/tanuki",
+        "openhackai/OpenHack"
       ]
     },
     {
@@ -70,7 +71,8 @@
         "uphiago/recon-skills",
         "0xSteph/pentest-ai-agents",
         "trailofbits/skills",
-        "andypitcher/ponytail-sec"
+        "andypitcher/ponytail-sec",
+        "DsokeyyV/web-vuln-skills"
       ]
     },
     {
