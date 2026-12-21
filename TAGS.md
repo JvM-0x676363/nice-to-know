@@ -2,13 +2,13 @@
 
 Tags are derived from `tag_rules` in categories.json.
 
-- [`ai`](#ai) (105)
+- [`ai`](#ai) (106)
 - [`blue-team`](#blue-team) (22)
 - [`claude-code`](#claude-code) (40)
 - [`cloud`](#cloud) (16)
 - [`mcp`](#mcp) (29)
 - [`pt-br`](#pt-br) (3)
-- [`red-team`](#red-team) (35)
+- [`red-team`](#red-team) (36)
 
 ## ai
 
@@ -86,6 +86,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [open-policy-agent/opa](https://github.com/open-policy-agent/opa): Open Policy Agent \(OPA\) is an open source, general-purpose policy engine.
 - [openai/codex-security](https://github.com/openai/codex-security): OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security
 - [openai/skills](https://github.com/openai/skills): Skills Catalog for Codex
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack): The \#1 Open Source Pentest Harness
 - [OWASP/AISVS](https://github.com/OWASP/AISVS): The AI Security Verification Standard \(AISVS\) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.
 - [OWASP/Basileak](https://github.com/OWASP/Basileak): Intentionally vulnerable LLM
 - [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp): OWASP legacy2mcp: understand any Python or JS/TS codebase, label every business flow by risk, and turn the flows you approve into a safe, audit-logged MCP server.
@@ -96,7 +97,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): Learn AI Engineering\! Learn it. Build it. Ship it for others.
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk): CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [samugit83/redamon](https://github.com/samugit83/redamon): Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red): claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 - [sooryathejas/METATRON](https://github.com/sooryathejas/METATRON): AI-powered penetration testing assistant using local LLM on linux \(Parrot OS\)
 - [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC): Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.
@@ -177,7 +178,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory): \#1 Persistent memory for AI coding agents based on real-world benchmarks
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk): CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [samugit83/redamon](https://github.com/samugit83/redamon): Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red): claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 - [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC): Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.
 - [trailofbits/claude-code-config](https://github.com/trailofbits/claude-code-config): Opinionated defaults, documentation, and workflows for Claude Code at Trail of Bits
@@ -230,7 +231,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise): Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): Learn AI Engineering\! Learn it. Build it. Ship it for others.
 - [samugit83/redamon](https://github.com/samugit83/redamon): Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC): Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.
 - [uber/ADR](https://github.com/uber/ADR): ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber.
 - [UnboundCompute/security-agent-skills](https://github.com/UnboundCompute/security-agent-skills): Security-testing methodology as portable, tool-agnostic agent skills for Claude Code and any agent runtime: white-box bug hunting, AI-agent and LLM red-teaming, supply-chain risk, and appsec depth.
@@ -265,6 +266,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [microsoft/PyRIT](https://github.com/microsoft/PyRIT): Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.
 - [Mobius-Dev/mobius-llm-adversity](https://github.com/Mobius-Dev/mobius-llm-adversity): This repository documents a series of experiments focused on adversarial prompting and jailbreaks against large language models. It is part of my personal red teaming portfolio, intended to showcase prompt engineering techniques, jailbreak persistence, and alignment failure analysis.
 - [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot): Honeypots that hack the hacking agent back
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack): The \#1 Open Source Pentest Harness
 - [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD): game of active directory
 - [OWASP/APTS](https://github.com/OWASP/APTS): OWASP Autonomous Penetration Testing Standard
 - [OWASP/wstg](https://github.com/OWASP/wstg): The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.
