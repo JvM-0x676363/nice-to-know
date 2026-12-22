@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-label="nice-to-know: 186 repositories in 20 categories">
-<title>nice-to-know: 186 repositories in 20 categories</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-label="nice-to-know: 187 repositories in 21 categories">
+<title>nice-to-know: 187 repositories in 21 categories</title>
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#e8e4dc}
 .m{fill:#a8a3a3} .a{fill:#ffb000} .b{font-weight:700}
@@ -12,10 +12,10 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mo
 <path d="M7 19V7H19 M861 7H873V19 M873 177V189H861 M19 189H7V177" fill="none" stroke="#e8e4dc" stroke-width="1.5" opacity=".7"/>
 
 <text x="34" y="38" font-size="11" class="m" letter-spacing="1">CURATED STARS // JvM-0x676363</text>
-<text x="846" y="38" font-size="11" class="m" text-anchor="end">sync 2026-12-21 UTC</text>
+<text x="846" y="38" font-size="11" class="m" text-anchor="end">sync 2026-12-22 UTC</text>
 <line x1="34" y1="50" x2="846" y2="50" stroke="#676363"/>
 <g class="type"><text x="34" y="96" font-size="36" class="b"><tspan class="a">&gt; </tspan>nice-to-know</text></g>
 <line x1="34" y1="118" x2="846" y2="118" stroke="#676363" opacity=".5"/>
-<text class="r b" x="34" y="150" font-size="30" style="animation-delay:0.90s">186</text><text class="r m" x="34" y="170" font-size="11" letter-spacing="1" style="animation-delay:0.90s">REPOSITORIES</text><text class="r b" x="244" y="150" font-size="30" style="animation-delay:1.02s">20</text><text class="r m" x="244" y="170" font-size="11" letter-spacing="1" style="animation-delay:1.02s">CATEGORIES</text><text class="r b" x="454" y="150" font-size="30" style="animation-delay:1.14s">124</text><text class="r m" x="454" y="170" font-size="11" letter-spacing="1" style="animation-delay:1.14s">PUSHED THIS MONTH</text>
+<text class="r b" x="34" y="150" font-size="30" style="animation-delay:0.90s">187</text><text class="r m" x="34" y="170" font-size="11" letter-spacing="1" style="animation-delay:0.90s">REPOSITORIES</text><text class="r b" x="244" y="150" font-size="30" style="animation-delay:1.02s">21</text><text class="r m" x="244" y="170" font-size="11" letter-spacing="1" style="animation-delay:1.02s">CATEGORIES</text><text class="r b" x="454" y="150" font-size="30" style="animation-delay:1.14s">126</text><text class="r m" x="454" y="170" font-size="11" letter-spacing="1" style="animation-delay:1.14s">PUSHED THIS MONTH</text>
 
 </svg>

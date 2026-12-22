@@ -3,7 +3,7 @@
 Tags are derived from `tag_rules` in categories.json.
 
 - [`ai`](#ai) (106)
-- [`blue-team`](#blue-team) (22)
+- [`blue-team`](#blue-team) (23)
 - [`claude-code`](#claude-code) (40)
 - [`cloud`](#cloud) (16)
 - [`mcp`](#mcp) (29)
@@ -130,6 +130,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [elastic/detection-rules](https://github.com/elastic/detection-rules)
 - [elceef/dnstwist](https://github.com/elceef/dnstwist): Domain name permutation engine for detecting homograph phishing attacks, typo squatting, and brand impersonation
 - [filipi86/drogonsec](https://github.com/filipi86/drogonsec): High-performance open-source security scanner combining SAST, SCA, Secret Detection, and IaC analysis, built for developers and CI/CD pipelines, using AI for recommendation\!
+- [FzRsLLaSheR/CrownBreaker](https://github.com/FzRsLLaSheR/CrownBreaker): Read-only security assessment for Active Directory: Tier 0 attack paths, minimum fix set and 85 checks. Community edition." --add-topic active-directory,security-assessment,tier0,attack-paths,blue-team,windows-security,adcs,kerberos
 - [Hexastrike/PyrsistenceSniper](https://github.com/Hexastrike/PyrsistenceSniper): We took PersistenceSniper, merged it with Python, and misspelled it on purpose. Meet PyrsistenceSniper.
 - [M507/AI-SOC-Agent](https://github.com/M507/AI-SOC-Agent): Blackhat 2025 presentation and codebase: AI SOC agent &amp; MCP server for automated security investigation, alert triage, and incident response. Integrates with ELK, IRIS, and other platforms.
 - [Mah3Sec/ForgeGuardian](https://github.com/Mah3Sec/ForgeGuardian): Local-first, AI-native Software Supply Chain Security Platform
