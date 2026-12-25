@@ -89,7 +89,8 @@
         "addcontent/nuclei-mcp",
         "gogoymh/auto-ontology-mcp",
         "aws/agent-toolkit-for-aws",
-        "OWASP/legacy2mcp"
+        "OWASP/legacy2mcp",
+        "imouiche/complete-mitre-attack-mcp-server"
       ]
     },
     {
@@ -178,7 +179,8 @@
         "OWASP/www-project-threatatlas",
         "elceef/dnstwist",
         "Mah3Sec/ForgeGuardian",
-        "apurvsinghgautam/robin"
+        "apurvsinghgautam/robin",
+        "disposable-email-domains/disposable-email-domains"
       ]
     },
     {
@@ -212,7 +214,8 @@
         "OWASP/www-project-api-security-testing-framework",
         "trailofbits/semgrep-rules",
         "OWASP/Go-SCP",
-        "OWASP/wstg"
+        "OWASP/wstg",
+        "brennocm/PII-BR"
       ]
     },
     {
@@ -224,7 +227,8 @@
         "zoph-io/aws-security-survival-kit",
         "RedTeamOperations/RedCloud-OS",
         "floci-io/floci",
-        "sivchari/kumo"
+        "sivchari/kumo",
+        "octelium/octelium"
       ]
     },
     {
@@ -245,7 +249,8 @@
         "martin-olivier/airgorah",
         "unode/firefox_decrypt",
         "Z4nzu/hackingtool",
-        "D4Vinci/Scrapling"
+        "D4Vinci/Scrapling",
+        "kinghacker0/WhatsApp-OSINT"
       ]
     },
     {
@@ -269,7 +274,8 @@
         "TheCyberDefenseGuy/active-directory-attack-and-defense",
         "schorschii/LAPS4LINUX",
         "lithnet/access-manager",
-        "lithnet/ad-password-protection"
+        "lithnet/ad-password-protection",
+        "FzRsLLaSheR/CrownBreaker"
       ]
     },
     {
@@ -323,7 +329,8 @@
         "itsfatduck/optimizerDuck",
         "winboat-org/winboat",
         "harry0703/MangoDisk",
-        "elripalda/RecompLauncher"
+        "elripalda/RecompLauncher",
+        "hnykda/wifi-heatmapper"
       ]
     }
   ],
