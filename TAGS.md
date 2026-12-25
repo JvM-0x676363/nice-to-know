@@ -6,7 +6,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [`blue-team`](#blue-team) (23)
 - [`claude-code`](#claude-code) (40)
 - [`cloud`](#cloud) (16)
-- [`mcp`](#mcp) (29)
+- [`mcp`](#mcp) (30)
 - [`pt-br`](#pt-br) (3)
 - [`red-team`](#red-team) (36)
 
@@ -97,7 +97,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): Learn AI Engineering\! Learn it. Build it. Ship it for others.
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk): CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [samugit83/redamon](https://github.com/samugit83/redamon): Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red): claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 - [sooryathejas/METATRON](https://github.com/sooryathejas/METATRON): AI-powered penetration testing assistant using local LLM on linux \(Parrot OS\)
 - [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC): Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.
@@ -179,7 +179,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory): \#1 Persistent memory for AI coding agents based on real-world benchmarks
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk): CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [samugit83/redamon](https://github.com/samugit83/redamon): Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red): claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 - [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC): Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.
 - [trailofbits/claude-code-config](https://github.com/trailofbits/claude-code-config): Opinionated defaults, documentation, and workflows for Claude Code at Trail of Bits
@@ -223,6 +223,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify): Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
 - [harishsg993010/damn-vulnerable-MCP-server](https://github.com/harishsg993010/damn-vulnerable-MCP-server): Damn Vulnerable MCP Server
 - [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom): Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
+- [imouiche/complete-mitre-attack-mcp-server](https://github.com/imouiche/complete-mitre-attack-mcp-server): MCP server providing access to the MITRE ATT&amp;CK threat intelligence framework with 65 tools for querying techniques, tactics, groups, software, and mitigations across Enterprise, Mobile, and ICS domains.
 - [imouiche/mitre-atlas-mcp-server](https://github.com/imouiche/mitre-atlas-mcp-server): AI threat-modelling tools: architecture in, ATLAS out.
 - [M507/AI-SOC-Agent](https://github.com/M507/AI-SOC-Agent): Blackhat 2025 presentation and codebase: AI SOC agent &amp; MCP server for automated security investigation, alert triage, and incident response. Integrates with ELK, IRIS, and other platforms.
 - [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp): 160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early warning, migration and border flows, cyber, climate, news and more. Dated observation history, 29 research prompts, cited briefs, geofences, SSE dashboard. MIT, no paid API keys.
@@ -232,7 +233,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise): Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): Learn AI Engineering\! Learn it. Build it. Ship it for others.
 - [samugit83/redamon](https://github.com/samugit83/redamon): Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC): Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.
 - [uber/ADR](https://github.com/uber/ADR): ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber.
 - [UnboundCompute/security-agent-skills](https://github.com/UnboundCompute/security-agent-skills): Security-testing methodology as portable, tool-agnostic agent skills for Claude Code and any agent runtime: white-box bug hunting, AI-agent and LLM red-teaming, supply-chain risk, and appsec depth.
