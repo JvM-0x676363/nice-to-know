@@ -2,11 +2,11 @@
 
 Tags are derived from `tag_rules` in categories.json.
 
-- [`ai`](#ai) (106)
-- [`blue-team`](#blue-team) (23)
+- [`ai`](#ai) (107)
+- [`blue-team`](#blue-team) (24)
 - [`claude-code`](#claude-code) (40)
-- [`cloud`](#cloud) (16)
-- [`mcp`](#mcp) (30)
+- [`cloud`](#cloud) (17)
+- [`mcp`](#mcp) (31)
 - [`pt-br`](#pt-br) (3)
 - [`red-team`](#red-team) (36)
 
@@ -83,6 +83,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [nokia-applied-research/AnyJev](https://github.com/nokia-applied-research/AnyJev): Turn any LLM into a Jev-style decision model: typed decisions, real probabilities, no training. \(continue updating, welcome any issue and PR request\)
 - [NVIDIA/garak](https://github.com/NVIDIA/garak): the LLM vulnerability scanner
 - [obra/superpowers](https://github.com/obra/superpowers): An agentic skills framework &amp; software development methodology that works.
+- [octelium/octelium](https://github.com/octelium/octelium): A next-gen FOSS self-hosted unified zero trust secure access platform that can operate as a remote access VPN, a ZTNA platform, API/AI/MCP gateway, a PaaS, an ngrok-alternative and a homelab infrastructure.
 - [open-policy-agent/opa](https://github.com/open-policy-agent/opa): Open Policy Agent \(OPA\) is an open source, general-purpose policy engine.
 - [openai/codex-security](https://github.com/openai/codex-security): OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security
 - [openai/skills](https://github.com/openai/skills): Skills Catalog for Codex
@@ -124,6 +125,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy): Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
 - [beenuar/AiSOC](https://github.com/beenuar/AiSOC): Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.
 - [BoaThor/CVE-Resources](https://github.com/BoaThor/CVE-Resources): CVE triage from public sources \(EUVD, NVD, CISA KEV, CIRCL, OSV, EPSS\) – SBOM-based matching, workbench with triage deadlines. PowerShell + cross-platform GUI.
+- [brennocm/PII-BR](https://github.com/brennocm/PII-BR): PII detection and masking for Brazilian Portuguese \(LGPD\): hybrid NER + checksum validation for CPF, CNPJ \(incl. alphanumeric\), phone, CEP and more.
 - [cc1a2b/JShunter](https://github.com/cc1a2b/JShunter): jshunter is a command-line tool designed for analyzing JavaScript files and extracting endpoints. This tool specializes in identifying sensitive data, such as API endpoints and potential security vulnerabilities, making it an essential resource for and bug bounty hunters and security researchers.
 - [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend): Agentic ASPM, the open source Snyk alternative. A full security audit in one command
 - [DShamzaj/wazuh-shadow-ai-detection](https://github.com/DShamzaj/wazuh-shadow-ai-detection): This repository holds the integration script with all required objects needed to detect unaurthorized use of ai with wazuh
@@ -200,6 +202,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [floci-io/floci](https://github.com/floci-io/floci): Light, fluffy, and always free - The AWS Local Emulator alternative
 - [GAM-team/GAM](https://github.com/GAM-team/GAM): command line management for Google Workspace
 - [mondoohq/cnspec](https://github.com/mondoohq/cnspec): An open source, cloud-native security to protect everything from build to runtime
+- [octelium/octelium](https://github.com/octelium/octelium): A next-gen FOSS self-hosted unified zero trust secure access platform that can operate as a remote access VPN, a ZTNA platform, API/AI/MCP gateway, a PaaS, an ngrok-alternative and a homelab infrastructure.
 - [open-policy-agent/opa](https://github.com/open-policy-agent/opa): Open Policy Agent \(OPA\) is an open source, general-purpose policy engine.
 - [RedTeamOperations/RedCloud-OS](https://github.com/RedTeamOperations/RedCloud-OS): RedCloudOS is a Cloud Adversary Simulation Operating System for Red Teams to assess the Cloud Security of Leading Cloud Service Providers \(CSPs\)
 - [sivchari/kumo](https://github.com/sivchari/kumo): A lightweight AWS service emulator written in Go
@@ -229,6 +232,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp): 160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early warning, migration and border flows, cyber, climate, news and more. Dated observation history, 29 research prompts, cited briefs, geofences, SSE dashboard. MIT, no paid API keys.
 - [MorDavid/BloodHound-MCP-AI](https://github.com/MorDavid/BloodHound-MCP-AI): BloodHound-MCP-AI is integration that connects BloodHound with AI through Model Context Protocol, allowing security professionals to analyze Active Directory attack paths using natural language instead of complex Cypher queries.
 - [mukul975/cve-mcp-server](https://github.com/mukul975/cve-mcp-server): Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&amp;CK, Shodan, VirusTotal, and more.
+- [octelium/octelium](https://github.com/octelium/octelium): A next-gen FOSS self-hosted unified zero trust secure access platform that can operate as a remote access VPN, a ZTNA platform, API/AI/MCP gateway, a PaaS, an ngrok-alternative and a homelab infrastructure.
 - [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp): OWASP legacy2mcp: understand any Python or JS/TS codebase, label every business flow by risk, and turn the flows you approve into a safe, audit-logged MCP server.
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise): Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): Learn AI Engineering\! Learn it. Build it. Ship it for others.

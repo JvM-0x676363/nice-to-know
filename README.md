@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="nice-to-know: 190 repositories in 21 categories">
+<img src="assets/header.svg" width="100%" alt="nice-to-know: 193 repositories in 20 categories">
 
 > [!NOTE]
 > My GitHub stars, sorted by topic and refreshed every day. This is a personal list: it does not accept issues or pull requests.
@@ -11,12 +11,12 @@
 
 <table>
 <tr><td><a href="#-ai-pentest--red-team">🤖 AI Pentest & Red Team</a> <sub>15</sub></td><td><a href="#-llm-security--ai-red-teaming">🧠 LLM Security & AI Red Teaming</a> <sub>12</sub></td><td><a href="#️-agent-security--guardrails">🛡️ Agent Security & Guardrails</a> <sub>8</sub></td></tr>
-<tr><td><a href="#-security-skills-for-coding-agents">🧰 Security Skills for Coding Agents</a> <sub>12</sub></td><td><a href="#-mcp-servers">🔌 MCP Servers</a> <sub>10</sub></td><td><a href="#-skills-plugins--harnesses-for-coding-agents">✨ Skills, Plugins & Harnesses for Coding Agents</a> <sub>16</sub></td></tr>
+<tr><td><a href="#-security-skills-for-coding-agents">🧰 Security Skills for Coding Agents</a> <sub>12</sub></td><td><a href="#-mcp-servers">🔌 MCP Servers</a> <sub>11</sub></td><td><a href="#-skills-plugins--harnesses-for-coding-agents">✨ Skills, Plugins & Harnesses for Coding Agents</a> <sub>16</sub></td></tr>
 <tr><td><a href="#️-coding-agents-context--memory">⚙️ Coding Agents, Context & Memory</a> <sub>13</sub></td><td><a href="#-llms-rag--knowledge-bases">📚 LLMs, RAG & Knowledge Bases</a> <sub>9</sub></td><td><a href="#-soc-detection--blue-team">🔵 SOC, Detection & Blue Team</a> <sub>9</sub></td></tr>
-<tr><td><a href="#️-threat-intelligence--cves">🕵️ Threat Intelligence & CVEs</a> <sub>7</sub></td><td><a href="#-honeypots--deception">🍯 Honeypots & Deception</a> <sub>4</sub></td><td><a href="#-appsec--devsecops">🧪 AppSec & DevSecOps</a> <sub>16</sub></td></tr>
-<tr><td><a href="#️-cloud-security--aws">☁️ Cloud Security & AWS</a> <sub>5</sub></td><td><a href="#-offensive-tools--recon">🔴 Offensive Tools & Recon</a> <sub>14</sub></td><td><a href="#-wordlists-passwords--bug-bounty">🔑 Wordlists, Passwords & Bug Bounty</a> <sub>5</sub></td></tr>
-<tr><td><a href="#-active-directory">🏢 Active Directory</a> <sub>5</sub></td><td><a href="#-labs--learning">🎓 Labs & Learning</a> <sub>5</sub></td><td><a href="#-design-ui--frontend">🎨 Design, UI & Frontend</a> <sub>7</sub></td></tr>
-<tr><td><a href="#️-developer-tools--automation">🛠️ Developer Tools & Automation</a> <sub>9</sub></td><td><a href="#-system--utilities">💻 System & Utilities</a> <sub>5</sub></td><td><a href="#-unsorted">📥 Unsorted</a> <sub>4</sub></td></tr>
+<tr><td><a href="#️-threat-intelligence--cves">🕵️ Threat Intelligence & CVEs</a> <sub>8</sub></td><td><a href="#-honeypots--deception">🍯 Honeypots & Deception</a> <sub>4</sub></td><td><a href="#-appsec--devsecops">🧪 AppSec & DevSecOps</a> <sub>17</sub></td></tr>
+<tr><td><a href="#️-cloud-security--aws">☁️ Cloud Security & AWS</a> <sub>6</sub></td><td><a href="#-offensive-tools--recon">🔴 Offensive Tools & Recon</a> <sub>15</sub></td><td><a href="#-wordlists-passwords--bug-bounty">🔑 Wordlists, Passwords & Bug Bounty</a> <sub>5</sub></td></tr>
+<tr><td><a href="#-active-directory">🏢 Active Directory</a> <sub>6</sub></td><td><a href="#-labs--learning">🎓 Labs & Learning</a> <sub>5</sub></td><td><a href="#-design-ui--frontend">🎨 Design, UI & Frontend</a> <sub>7</sub></td></tr>
+<tr><td><a href="#️-developer-tools--automation">🛠️ Developer Tools & Automation</a> <sub>9</sub></td><td><a href="#-system--utilities">💻 System & Utilities</a> <sub>6</sub></td></tr>
 </table>
 
 <sub>Activity is the last push: 🟢 within 30 days · 🟡 within 6 months · 🔴 older · tags in [TAGS.md](TAGS.md)</sub>
@@ -53,7 +53,7 @@ _LLM scanners, jailbreaks, prompt injection and intentionally vulnerable AI labs
 |---|---:|---|
 | **[elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S)**<br><sub>LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE\! - AI SYSTEMS TRANSPARENCY FOR ALL\! 👐</sub> | 54.5k | 🟢&nbsp;3d&nbsp;ago |
 | **[togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks)**<br><sub>LIST OF ALL MY JAILBREAKS</sub> | 30.1k | 🟢&nbsp;10d&nbsp;ago |
-| **[NVIDIA/garak](https://github.com/NVIDIA/garak)**<br><sub>the LLM vulnerability scanner · Python</sub> | 13.1k | 🟢&nbsp;2d&nbsp;ago |
+| **[NVIDIA/garak](https://github.com/NVIDIA/garak)**<br><sub>the LLM vulnerability scanner · Python</sub> | 13.2k | 🟢&nbsp;2d&nbsp;ago |
 | **[microsoft/PyRIT](https://github.com/microsoft/PyRIT)**<br><sub>Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web… · Python</sub> | 5.5k | 🟢&nbsp;today |
 | **[microsoft/AI-Red-Teaming-Playground-Labs](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs)**<br><sub>AI Red Teaming playground labs to run AI Red Teaming trainings including infrastructure. · TypeScript</sub> | 2.4k | 🔴&nbsp;10mo&nbsp;ago |
 | **[harishsg993010/damn-vulnerable-MCP-server](https://github.com/harishsg993010/damn-vulnerable-MCP-server)**<br><sub>Damn Vulnerable MCP Server · Python</sub> | 1.4k | 🟡&nbsp;1mo&nbsp;ago |
@@ -120,6 +120,7 @@ _Model Context Protocol servers that connect AI agents to tools and data._
 | **[M507/AI-SOC-Agent](https://github.com/M507/AI-SOC-Agent)**<br><sub>Blackhat 2025 presentation and codebase: AI SOC agent &amp; MCP server for automated security investigation, alert triage, and incident respons… · Python</sub> | 80 | 🟡&nbsp;1mo&nbsp;ago |
 | **[addcontent/nuclei-mcp](https://github.com/addcontent/nuclei-mcp)**<br><sub>An implementation of a Model Context Protocol \(MCP\) for the Nuclei scanner. This tool enables context-aware vulnerability scanning by intel… · Go</sub> | 52 | 🔴&nbsp;1y&nbsp;ago |
 | **[OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp)**<br><sub>OWASP legacy2mcp: understand any Python or JS/TS codebase, label every business flow by risk, and turn the flows you approve into a safe, a… · Python</sub> | 39 | 🟢&nbsp;today |
+| **[imouiche/complete-mitre-attack-mcp-server](https://github.com/imouiche/complete-mitre-attack-mcp-server)**<br><sub>MCP server providing access to the MITRE ATT&amp;CK threat intelligence framework with 65 tools for querying techniques, tactics, groups, softw… · Python</sub> | 6 | 🟡&nbsp;1mo&nbsp;ago |
 
 [↑ back to contents](#contents)
 
@@ -129,7 +130,7 @@ _Skill collections and frameworks that shape how coding agents behave._
 
 | Repository | Stars | Activity |
 |---|---:|---|
-| **[obra/superpowers](https://github.com/obra/superpowers)**<br><sub>An agentic skills framework &amp; software development methodology that works. · Shell</sub> | 343.5k | 🟢&nbsp;1d&nbsp;ago |
+| **[obra/superpowers](https://github.com/obra/superpowers)**<br><sub>An agentic skills framework &amp; software development methodology that works. · Shell</sub> | 343.6k | 🟢&nbsp;1d&nbsp;ago |
 | **[affaan-m/ECC](https://github.com/affaan-m/ECC)**<br><sub>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Cod… · JavaScript</sub> | 328.5k | 🟢&nbsp;2d&nbsp;ago |
 | **[deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)**<br><sub>DeepSeek Harness: Everything is a Plugin. · TypeScript</sub> | 300.2k | 🟢&nbsp;2d&nbsp;ago |
 | **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)**<br><sub>Production-grade engineering skills for AI coding agents. · JavaScript</sub> | 126.7k | 🟢&nbsp;1d&nbsp;ago |
@@ -214,6 +215,7 @@ _CTI sources, IOCs, CVE triage and threat modeling._
 |---|---:|---|
 | **[apurvsinghgautam/robin](https://github.com/apurvsinghgautam/robin)**<br><sub>AI-Powered Dark Web OSINT Tool · Python</sub> | 8.6k | 🟡&nbsp;2mo&nbsp;ago |
 | **[fastfire/deepdarkCTI](https://github.com/fastfire/deepdarkCTI)**<br><sub>Collection of Cyber Threat Intelligence sources from the deep and dark web</sub> | 7.7k | 🟢&nbsp;today |
+| **[disposable-email-domains/disposable-email-domains](https://github.com/disposable-email-domains/disposable-email-domains)**<br><sub>a list of disposable email domains · Python</sub> | 5.9k | 🟢&nbsp;today |
 | **[elceef/dnstwist](https://github.com/elceef/dnstwist)**<br><sub>Domain name permutation engine for detecting homograph phishing attacks, typo squatting, and brand impersonation · Python</sub> | 5.8k | 🔴&nbsp;1y&nbsp;ago |
 | **[OWASP/www-project-threatatlas](https://github.com/OWASP/www-project-threatatlas)**<br><sub>OWASP ThreatAtlas is a collaborative platform for community-driven threat modeling. · TypeScript</sub> | 128 | 🟢&nbsp;28d&nbsp;ago |
 | **[Mah3Sec/ForgeGuardian](https://github.com/Mah3Sec/ForgeGuardian)**<br><sub>Local-first, AI-native Software Supply Chain Security Platform · Go</sub> | 69 | 🟡&nbsp;3mo&nbsp;ago |
@@ -245,7 +247,7 @@ _SAST, SCA, secret scanning, IaC scanners and vulnerability management._
 | **[semgrep/semgrep](https://github.com/semgrep/semgrep)**<br><sub>Lightweight static analysis for many languages. Find bug variants with patterns that look like source code. · C</sub> | 18.5k | 🟢&nbsp;today |
 | **[google/osv-scanner](https://github.com/google/osv-scanner)**<br><sub>Vulnerability scanner written in Go which uses the data provided by https://osv.dev · Go</sub> | 11.9k | 🟢&nbsp;1d&nbsp;ago |
 | **[OWASP/wstg](https://github.com/OWASP/wstg)**<br><sub>The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services. · CSS</sub> | 10.7k | 🟢&nbsp;today |
-| **[bridgecrewio/checkov](https://github.com/bridgecrewio/checkov)**<br><sub>Prevent cloud misconfigurations and find vulnerabilities during build-time in infrastructure as code, container images and open source pack… · Python</sub> | 9.2k | 🟢&nbsp;today |
+| **[bridgecrewio/checkov](https://github.com/bridgecrewio/checkov)**<br><sub>Prevent cloud misconfigurations and find vulnerabilities during build-time in infrastructure as code, container images and open source pack… · Python</sub> | 9.2k | 🟢&nbsp;1d&nbsp;ago |
 | **[yandex/gixy](https://github.com/yandex/gixy)**<br><sub>Nginx configuration static analyzer · Python</sub> | 8.5k | 🔴&nbsp;2y&nbsp;ago |
 | **[DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo)**<br><sub>Open-Source Unified Vulnerability Management, DevSecOps &amp; ASPM · Python</sub> | 5.4k | 🟢&nbsp;today |
 | **[OWASP/Go-SCP](https://github.com/OWASP/Go-SCP)**<br><sub>Golang Secure Coding Practices guide · Go</sub> | 5.3k | 🔴&nbsp;2y&nbsp;ago |
@@ -257,6 +259,7 @@ _SAST, SCA, secret scanning, IaC scanners and vulnerability management._
 | **[mondoohq/cnspec](https://github.com/mondoohq/cnspec)**<br><sub>An open source, cloud-native security to protect everything from build to runtime · Go</sub> | 453 | 🟢&nbsp;today |
 | **[filipi86/drogonsec](https://github.com/filipi86/drogonsec)**<br><sub>High-performance open-source security scanner combining SAST, SCA, Secret Detection, and IaC analysis, built for developers and CI/CD pipel… · Go</sub> | 227 | 🟢&nbsp;11d&nbsp;ago |
 | **[OWASP/www-project-api-security-testing-framework](https://github.com/OWASP/www-project-api-security-testing-framework)**<br><sub>OWASP Foundation web repository · Java</sub> | 166 | 🟢&nbsp;3d&nbsp;ago |
+| **[brennocm/PII-BR](https://github.com/brennocm/PII-BR)**<br><sub>PII detection and masking for Brazilian Portuguese \(LGPD\): hybrid NER + checksum validation for CPF, CNPJ \(incl. alphanumeric\), phone, CEP… · Python</sub> | 2 | 🟡&nbsp;1mo&nbsp;ago |
 
 [↑ back to contents](#contents)
 
@@ -267,6 +270,7 @@ _AWS and cloud security, IAM, local emulators and adversary simulation._
 | Repository | Stars | Activity |
 |---|---:|---|
 | **[floci-io/floci](https://github.com/floci-io/floci)**<br><sub>Light, fluffy, and always free - The AWS Local Emulator alternative · Java</sub> | 32.7k | 🟢&nbsp;today |
+| **[octelium/octelium](https://github.com/octelium/octelium)**<br><sub>A next-gen FOSS self-hosted unified zero trust secure access platform that can operate as a remote access VPN, a ZTNA platform, API/AI/MCP… · Go</sub> | 4.3k | 🟢&nbsp;today |
 | **[sivchari/kumo](https://github.com/sivchari/kumo)**<br><sub>A lightweight AWS service emulator written in Go · Go</sub> | 1.5k | 🟢&nbsp;today |
 | **[RedTeamOperations/RedCloud-OS](https://github.com/RedTeamOperations/RedCloud-OS)**<br><sub>RedCloudOS is a Cloud Adversary Simulation Operating System for Red Teams to assess the Cloud Security of Leading Cloud Service Providers \(… · Shell</sub> | 677 | 🔴&nbsp;10mo&nbsp;ago |
 | **[zoph-io/aws-security-survival-kit](https://github.com/zoph-io/aws-security-survival-kit)**<br><sub>Bare minimum AWS Security Alerting and Secure by default Configuration · Makefile</sub> | 524 | 🟡&nbsp;3mo&nbsp;ago |
@@ -286,6 +290,7 @@ _Recon, fuzzing, web exploitation and classic pentest tools._
 | **[martin-olivier/airgorah](https://github.com/martin-olivier/airgorah)**<br><sub>A WiFi security auditing software · Rust</sub> | 7.9k | 🟢&nbsp;10d&nbsp;ago |
 | **[swisskyrepo/SSRFmap](https://github.com/swisskyrepo/SSRFmap)**<br><sub>Automatic SSRF fuzzer and exploitation tool · Python</sub> | 3.7k | 🟡&nbsp;4mo&nbsp;ago |
 | **[unode/firefox_decrypt](https://github.com/unode/firefox_decrypt)**<br><sub>Firefox Decrypt is a tool to extract passwords from Mozilla \(Firefox™, Waterfox™, Thunderbird®, SeaMonkey®\) profiles · Python</sub> | 2.5k | 🟡&nbsp;2mo&nbsp;ago |
+| **[kinghacker0/WhatsApp-OSINT](https://github.com/kinghacker0/WhatsApp-OSINT)**<br><sub>OSINT tool for WhatsApp that allows you to obtain profile pictures, verify Business accounts, check status and user information, analyze li… · Python</sub> | 1.7k | 🔴&nbsp;1y&nbsp;ago |
 | **[hahwul/jwt-hack](https://github.com/hahwul/jwt-hack)**<br><sub>JSON Web Token Hack Toolkit · Rust</sub> | 1.1k | 🟢&nbsp;5d&nbsp;ago |
 | **[assetnote/php2shell-scanner](https://github.com/assetnote/php2shell-scanner)**<br><sub>High fidelity scanner for php2shell \(CVE-2026-109618 and CVE-2026-109619\) · Python</sub> | 1k | 🟡&nbsp;2mo&nbsp;ago |
 | **[cc1a2b/JShunter](https://github.com/cc1a2b/JShunter)**<br><sub>jshunter is a command-line tool designed for analyzing JavaScript files and extracting endpoints. This tool specializes in identifying sens… · Go</sub> | 555 | 🟡&nbsp;3mo&nbsp;ago |
@@ -321,6 +326,7 @@ _Active Directory labs, attack and defense._
 | **[lithnet/ad-password-protection](https://github.com/lithnet/ad-password-protection)**<br><sub>Active Directory password filter featuring breached password checking and custom complexity rules · C#</sub> | 586 | 🟡&nbsp;2mo&nbsp;ago |
 | **[lithnet/access-manager](https://github.com/lithnet/access-manager)**<br><sub>Access Manager provides web-based access to local admin \(LAPS\) passwords, BitLocker recovery keys, and just-in-time administrative access t… · C#</sub> | 268 | 🟡&nbsp;1mo&nbsp;ago |
 | **[schorschii/LAPS4LINUX](https://github.com/schorschii/LAPS4LINUX)**<br><sub>Local Administrator Password Solution \(LAPS\) - implementation for Linux, macOS and Windows with additional features · Python</sub> | 102 | 🟡&nbsp;1mo&nbsp;ago |
+| **[FzRsLLaSheR/CrownBreaker](https://github.com/FzRsLLaSheR/CrownBreaker)**<br><sub>Read-only security assessment for Active Directory: Tier 0 attack paths, minimum fix set and 85 checks. Community edition." --add-topic act…</sub> | 30 | 🟢&nbsp;6d&nbsp;ago |
 | **[TheCyberDefenseGuy/active-directory-attack-and-defense](https://github.com/TheCyberDefenseGuy/active-directory-attack-and-defense)**<br><sub>A technical reference on Active Directory attack techniques, detection and defense.</sub> | 2 | 🔴&nbsp;7mo&nbsp;ago |
 
 [↑ back to contents](#contents)
@@ -384,18 +390,6 @@ _Windows/Linux utilities, virtualization and disk cleanup._
 | **[itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck)**<br><sub>Free, open-source Windows optimization tool for performance, privacy, and simplicity. · C#</sub> | 15k | 🟢&nbsp;today |
 | **[harry0703/MangoDisk](https://github.com/harry0703/MangoDisk)**<br><sub>Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, syste… · Rust</sub> | 7.6k | 🟢&nbsp;6d&nbsp;ago |
 | **[elripalda/RecompLauncher](https://github.com/elripalda/RecompLauncher)**<br><sub>PC recomps, all in one place. Find, install, update and play PC recomps from one launcher. · Rust</sub> | 7k | 🟢&nbsp;today |
-
-[↑ back to contents](#contents)
-
-## 📥 Unsorted
-
-_New stars. Add them to a category in categories.json._
-
-| Repository | Stars | Activity |
-|---|---:|---|
-| **[kinghacker0/WhatsApp-OSINT](https://github.com/kinghacker0/WhatsApp-OSINT)**<br><sub>OSINT tool for WhatsApp that allows you to obtain profile pictures, verify Business accounts, check status and user information, analyze li… · Python</sub> | 1.7k | 🔴&nbsp;1y&nbsp;ago |
 | **[hnykda/wifi-heatmapper](https://github.com/hnykda/wifi-heatmapper)**<br><sub>Free Wi-Fi heat map and site survey app for macOS, Windows and Linux: map coverage, find dead zones, measure real speed with iperf3" · TypeScript</sub> | 330 | 🟢&nbsp;4d&nbsp;ago |
-| **[FzRsLLaSheR/CrownBreaker](https://github.com/FzRsLLaSheR/CrownBreaker)**<br><sub>Read-only security assessment for Active Directory: Tier 0 attack paths, minimum fix set and 85 checks. Community edition." --add-topic act…</sub> | 30 | 🟢&nbsp;6d&nbsp;ago |
-| **[imouiche/complete-mitre-attack-mcp-server](https://github.com/imouiche/complete-mitre-attack-mcp-server)**<br><sub>MCP server providing access to the MITRE ATT&amp;CK threat intelligence framework with 65 tools for querying techniques, tactics, groups, softw… · Python</sub> | 6 | 🟡&nbsp;1mo&nbsp;ago |
 
 [↑ back to contents](#contents)
