@@ -2,7 +2,7 @@
 
 Tags are derived from `tag_rules` in categories.json.
 
-- [`ai`](#ai) (109)
+- [`ai`](#ai) (110)
 - [`blue-team`](#blue-team) (24)
 - [`claude-code`](#claude-code) (40)
 - [`cloud`](#cloud) (17)
@@ -39,6 +39,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [c0tton-fluff/caido-mcp-server](https://github.com/c0tton-fluff/caido-mcp-server): MCP server for Caido proxy integration. Enables AI assistants like Claude Code to browse, analyse, and interact with HTTP traffic.
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill): A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 - [codeaashu/free-claude-code](https://github.com/codeaashu/free-claude-code): Use claude-code for free in the terminal, VSCode extension or via discord like openclaw
+- [colombo-77/Trapman](https://github.com/colombo-77/Trapman): Endless honeypot maze for AI attack agents
 - [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend): Agentic ASPM, the open source Snyk alternative. A full security audit in one command
 - [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling): 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl\! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling\_dev
 - [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits): The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.
@@ -92,7 +93,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [openhackai/OpenHack](https://github.com/openhackai/OpenHack): The \#1 Open Source Pentest Harness
 - [OWASP/AISVS](https://github.com/OWASP/AISVS): The AI Security Verification Standard \(AISVS\) focuses on providing developers, architects, and security professionals with a structured checklist to verify the security of AI-driven applications.
 - [OWASP/Basileak](https://github.com/OWASP/Basileak): Intentionally vulnerable LLM
-- [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp): OWASP legacy2mcp: understand any Python or JS/TS codebase, label every business flow by risk, and turn the flows you approve into a safe, audit-logged MCP server.
+- [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp): OWASP legacy2mcp: turn anything \(APIs, databases, queues, files, websites, code in 17 languages\) into a safe, audit-logged MCP server. One command: legacy2mcp init &lt;anything&gt;
 - [OWASP/OWASP-Agentic-AI-Goat](https://github.com/OWASP/OWASP-Agentic-AI-Goat)
 - [Pigyon/tanuki](https://github.com/Pigyon/tanuki): Proxy for AI security testing. keeping real target data out of LLM'S API logs.
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise): More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.
@@ -100,7 +101,7 @@ Tags are derived from `tag_rules` in categories.json.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): Learn AI Engineering\! Learn it. Build it. Ship it for others.
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk): CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [samugit83/redamon](https://github.com/samugit83/redamon): Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red): claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 - [sooryathejas/METATRON](https://github.com/sooryathejas/METATRON): AI-powered penetration testing assistant using local LLM on linux \(Parrot OS\)
 - [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC): Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.
@@ -178,12 +179,12 @@ Tags are derived from `tag_rules` in categories.json.
 - [marc-shade/world-intel-mcp](https://github.com/marc-shade/world-intel-mcp): 160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early warning, migration and border flows, cyber, climate, news and more. Dated observation history, 29 research prompts, cited briefs, geofences, SSE dashboard. MIT, no paid API keys.
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop): Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
 - [mukul975/cve-mcp-server](https://github.com/mukul975/cve-mcp-server): Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&amp;CK, Shodan, VirusTotal, and more.
-- [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp): OWASP legacy2mcp: understand any Python or JS/TS codebase, label every business flow by risk, and turn the flows you approve into a safe, audit-logged MCP server.
+- [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp): OWASP legacy2mcp: turn anything \(APIs, databases, queues, files, websites, code in 17 languages\) into a safe, audit-logged MCP server. One command: legacy2mcp init &lt;anything&gt;
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise): More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.
 - [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory): \#1 Persistent memory for AI coding agents based on real-world benchmarks
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk): CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [samugit83/redamon](https://github.com/samugit83/redamon): Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red): claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 - [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC): Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.
 - [trailofbits/claude-code-config](https://github.com/trailofbits/claude-code-config): Opinionated defaults, documentation, and workflows for Claude Code at Trail of Bits
@@ -235,11 +236,11 @@ Tags are derived from `tag_rules` in categories.json.
 - [MorDavid/BloodHound-MCP-AI](https://github.com/MorDavid/BloodHound-MCP-AI): BloodHound-MCP-AI is integration that connects BloodHound with AI through Model Context Protocol, allowing security professionals to analyze Active Directory attack paths using natural language instead of complex Cypher queries.
 - [mukul975/cve-mcp-server](https://github.com/mukul975/cve-mcp-server): Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&amp;CK, Shodan, VirusTotal, and more.
 - [octelium/octelium](https://github.com/octelium/octelium): A next-gen FOSS self-hosted unified zero trust secure access platform that can operate as a remote access VPN, a ZTNA platform, API/AI/MCP gateway, a PaaS, an ngrok-alternative and a homelab infrastructure.
-- [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp): OWASP legacy2mcp: understand any Python or JS/TS codebase, label every business flow by risk, and turn the flows you approve into a safe, audit-logged MCP server.
+- [OWASP/legacy2mcp](https://github.com/OWASP/legacy2mcp): OWASP legacy2mcp: turn anything \(APIs, databases, queues, files, websites, code in 17 languages\) into a safe, audit-logged MCP server. One command: legacy2mcp init &lt;anything&gt;
 - [repowise-dev/repowise](https://github.com/repowise-dev/repowise): More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch): Learn AI Engineering\! Learn it. Build it. Ship it for others.
 - [samugit83/redamon](https://github.com/samugit83/redamon): Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills): 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [sresarehumantoo/ARTEX-CC](https://github.com/sresarehumantoo/ARTEX-CC): Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.
 - [uber/ADR](https://github.com/uber/ADR): ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber.
 - [UnboundCompute/security-agent-skills](https://github.com/UnboundCompute/security-agent-skills): Security-testing methodology as portable, tool-agnostic agent skills for Claude Code and any agent runtime: white-box bug hunting, AI-agent and LLM red-teaming, supply-chain risk, and appsec depth.
